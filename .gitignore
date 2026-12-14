@@ -1,0 +1,36 @@
+# Datos crudos y referencias (pesados; se depositan en SRA/ENA o se descargan con scripts/01_*)
+raw_data/
+references/
+work/
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.zip
+*.k2d
+
+# Resultados pesados: se versionan solo tablas resumen pequeñas
+results/**/*.rds
+results/07_salmon/*/
+results/09_holobiont/**/*.k2report
+results/04_qc/*_fastqc.zip
+results/04_qc/multiqc_data/
+results/11_annotation/*.faa
+results/11_annotation/*.hits
+results/11_annotation/*.seed_orthologs
+results/11_annotation/temp/
+results/11_annotation/dbcan_*/
+results/08_tin/*.xls
+
+# Logs de Slurm y temporales
+logs/
+*.tmp.*
+.Rhistory
+.RData
+__pycache__/
+
+# Nunca versionar credenciales
+.config/
+*rclone.conf
+*.env
+*.agat.log

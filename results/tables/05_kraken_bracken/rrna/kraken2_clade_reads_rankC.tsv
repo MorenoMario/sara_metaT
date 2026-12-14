@@ -1,0 +1,269 @@
+taxid	name	lineage	Usand103	Usand104	Usand105	Usand106	Usand107	Usand108	Usand57	Usand58	Usand59	Usand60	Usand61	Usand62	Usand64	Usand65	Usand66	Usand67	Usand68	Usand69	Usand70	Usand71	Usand72	Usand73	Usand74	Usand76	Usand77	Usand78	Usand79	Usand80	Usand81	Usand82	Usand83	Usand84	Usand85	Usand86	Usand87
+7	Thermoprotei	root;Archaea;Crenarchaeota;Thermoprotei	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+1386	Anaerolineae	root;Bacteria;Chloroflexi;Anaerolineae	5	1	7	2	2	2	6	121	6	1	0	6	3	2	434	28	84	0	4	0	8	11	6	1	1	0	4	1	4	6	7	3	0	2	14
+1411	Chloroflexia	root;Bacteria;Chloroflexi;Chloroflexia	0	0	0	0	0	0	1	1	0	2	0	0	0	1	1	0	0	1	1	1	1	1	2	0	0	1	0	0	0	0	0	0	0	1	0
+1428	Dehalococcoidia	root;Bacteria;Chloroflexi;Dehalococcoidia	1	0	0	0	2	0	1	1	0	0	0	2	1	2	0	0	2	5	3	1	0	0	1	2	4	0	1	3	6	0	1	0	1	2	0
+1446	JG30-KF-CM66	root;Bacteria;Chloroflexi;JG30-KF-CM66	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+1448	KD4-96	root;Bacteria;Chloroflexi;KD4-96	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1450	Ktedonobacteria	root;Bacteria;Chloroflexi;Ktedonobacteria	2	0	0	6	1	1	2	3	1	1	0	5	2	3	0	2	2	5	6	0	1	0	0	2	1	0	5	4	2	2	7	2	3	3	1
+1673	Bacilli	root;Bacteria;Firmicutes;Bacilli	12181	4087	6890	23924	7037	5169	19123	6856	5119	5193	4811	29165	16011	21970	73905	15417	10664	13348	13000	14623	18294	36741	34349	41098	9851	6448	19640	11317	11260	61015	87481	10512	13081	17949	13218
+1859	Clostridia	root;Bacteria;Firmicutes;Clostridia	212	4	70	108	23	17	194	121	23	75	43	107	173	81	81	57	128	145	200	38	268	183	58	69	22	13	27	39	17	46	156	50	12	41	25
+2164	Negativicutes	root;Bacteria;Firmicutes;Negativicutes	6	0	2	0	0	0	10	14	2	10	13	27	16	10	23	4	24	30	39	2	19	14	4	6	7	6	1	0	0	0	2	0	0	7	1
+2379	Alphaproteobacteria	root;Bacteria;Proteobacteria;Alphaproteobacteria	288706	240670	168542	340510	297290	258579	508135	456654	373301	264055	208512	368261	251702	320169	475551	484937	389773	537563	420197	461183	313486	441471	467895	182590	241246	316877	363694	213821	306710	175037	272631	306119	391199	322985	211184
+3303	Gammaproteobacteria	root;Bacteria;Proteobacteria;Gammaproteobacteria	332393	93432	401752	9930	179901	252569	919918	392457	263352	293472	214215	540963	288244	422323	760138	495093	399778	532354	508024	330117	317139	1115138	1138277	250788	188730	205714	290290	128733	255085	373856	143112	527425	26227	119032	36931
+3845	Zetaproteobacteria	root;Bacteria;Proteobacteria;Zetaproteobacteria	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+4172	Embryophyta	root;Eukaryota;Archaeplastida;Chloroplastida;Charophyta;Phragmoplastophyta;Streptophyta;Embryophyta	9867	3942	5214	12460	5416	4558	25254	11430	5693	15520	3735	10378	4073	6765	42754	5313	3710	6518	6314	4207	11951	7460	34166	22042	10568	8031	6766	6040	4068	18085	81756	6918	5845	7888	10996
+5610	Chlorophyceae	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Chlorophyceae	28	29	15	23	16	3	10	1	0	81	4	8	83	4	16	4	3	6	12	5	18	13	5	68	717	36	197	496	599	23	129	3370	71	95	17
+5718	Clade VII	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Clade VII	6	0	0	2	1	0	1	2	0	1	0	2	1	0	2	1	1	2	3	0	1	1	4	2	1	1	0	0	0	2	7	3	0	2	1
+5724	Mamiellophyceae	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Mamiellophyceae	3	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	1	1	0	2	0	0	2	0	0	0	0	0	0	5	0	0	1	1
+5734	Nephroselmidophyceae	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Nephroselmidophyceae	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+5739	Prasinophytae	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Prasinophytae	8	0	0	7	3	1	2	2	0	0	0	2	1	0	0	0	0	1	1	1	3	5	2	6	2	0	2	0	0	2	7	2	1	3	2
+5747	Trebouxiophyceae	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Trebouxiophyceae	0	0	0	0	0	0	2	0	0	0	0	2	1	0	3	0	0	0	0	0	1	0	2	7	4	0	0	0	1	3	10	3	2	0	2
+5817	Ulvophyceae	root;Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Ulvophyceae	100	32	36	60	19	15	6	3	1	0	0	6	0	0	14	1	1	2	2	1	2	4	7	176	149	18	77	28	31	124	511	14	29	107	40
+5909	Ahnfeltiophycidae	root;Eukaryota;Archaeplastida;Rhodophyceae;Florideophycidae;Ahnfeltiophycidae	0	0	0	1	0	0	3	0	0	0	0	1	0	0	2	0	0	0	0	0	1	1	0	8	0	0	0	1	0	6	23	1	0	0	0
+5913	Corallinophycidae	root;Eukaryota;Archaeplastida;Rhodophyceae;Florideophycidae;Corallinophycidae	25	9	6	71	19	19	57	10	5	8	8	24	9	8	75	6	11	9	30	20	66	86	55	107	28	8	32	29	25	74	248	41	15	37	36
+5941	Nemaliophycidae	root;Eukaryota;Archaeplastida;Rhodophyceae;Florideophycidae;Nemaliophycidae	46361	25010	15407	10237	9004	6652	18	3	2	2	3	16	7	5	96	9	6	7	7	8	29	311	733	103591	69208	12543	41708	22577	15084	193561	191080	3263	20519	50160	12204
+5962	Rhodymeniophycidae	root;Eukaryota;Archaeplastida;Rhodophyceae;Florideophycidae;Rhodymeniophycidae	170419	78475	80638	457371	123818	101124	597875	104013	72908	66497	62346	342495	82420	142920	2415742	291044	160514	169775	146800	154095	293246	699844	1565970	975345	140631	110741	240244	292213	157948	1160027	3187654	212431	120484	146913	178226
+6304	Carpediomonas-like organisms	root;Eukaryota;Excavata;Metamonada;Fornicata;Carpediomonas-like organisms	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+6312	Cristamonadea	root;Eukaryota;Excavata;Metamonada;Parabasalia;Cristamonadea	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+6328	Cryptotermes symbiont group	root;Eukaryota;Excavata;Metamonada;Parabasalia;Cryptotermes symbiont group	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+6351	Trichonymphea	root;Eukaryota;Excavata;Metamonada;Parabasalia;Trichonymphea	0	0	1	0	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+8773	Aconoidasida	root;Eukaryota;SAR;Alveolata;Apicomplexa;Aconoidasida	0	0	0	0	2	0	2	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	1	3	0	0	0	0	2	0	0	1	0
+8783	Conoidasida	root;Eukaryota;SAR;Alveolata;Apicomplexa;Conoidasida	10	1	1	7	3	2	13	0	0	1	0	0	3	0	19	2	2	3	3	3	6	9	21	24	1	1	6	7	2	18	66	10	4	5	6
+8845	Novel Apicomplexa Class 1	root;Eukaryota;SAR;Alveolata;Apicomplexa;Novel Apicomplexa Class 1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+8846	Novel Apicomplexa Class 2	root;Eukaryota;SAR;Alveolata;Apicomplexa;Novel Apicomplexa Class 2	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+8849	Intramacronucleata	root;Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata	74038	5920	12499	261	1431	4974	22	6	22	4	4	5	5	13	27	5	8	30	13	2	14	12	18	34	35	2	19	32	19	197	324	31	151	441	117
+9198	Postciliodesmatophora	root;Eukaryota;SAR;Alveolata;Ciliophora;Postciliodesmatophora	12	0	0	1	0	1	1	0	0	0	0	0	0	0	4	0	2	0	0	0	0	0	3	0	0	0	1	6	1	2	2	1	0	0	0
+9219	Dinophyceae	root;Eukaryota;SAR;Alveolata;Dinoflagellata;Dinophyceae	5	4	2	18	3	2	30	8	1	6	1	5	7	2	10	1	5	10	10	1	24	16	13	14	6	3	8	3	8	21	59	17	3	12	9
+9341	Incertae Sedis	root;Eukaryota;SAR;Alveolata;Dinoflagellata;Incertae Sedis	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+9363	Colpodellida	root;Eukaryota;SAR;Alveolata;Protalveolata;Colpodellida	0	0	0	0	0	0	2	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0
+9371	Perkinsidae	root;Eukaryota;SAR;Alveolata;Protalveolata;Perkinsidae	0	1	0	1	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	2	3	0	4	0	0	0	0	0	0	3	0	0	1	0
+9376	Syndiniales	root;Eukaryota;SAR;Alveolata;Protalveolata;Syndiniales	36	1	5	36	14	7	21	9	6	5	4	33	2	13	148	10	7	25	11	15	24	41	29	49	6	12	12	17	6	44	113	23	17	38	13
+9391	Ascetosporea	root;Eukaryota;SAR;Rhizaria;Cercozoa;Ascetosporea	0	0	0	1	0	0	4	1	0	0	0	0	0	0	4	0	0	1	0	1	2	0	3	2	0	0	0	1	1	1	11	1	0	2	1
+9401	Cercomonadidae	root;Eukaryota;SAR;Rhizaria;Cercozoa;Cercomonadidae	0	0	0	0	0	0	1	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+9417	Glissomonadida	root;Eukaryota;SAR;Rhizaria;Cercozoa;Glissomonadida	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+9425	Granofilosea	root;Eukaryota;SAR;Rhizaria;Cercozoa;Granofilosea	0	0	0	0	0	0	0	0	59	0	0	0	0	0	0	0	0	0	302	1	4	0	10416	64	1	0	2	2	1	2	0	0	1	0	0
+9428	Imbricatea	root;Eukaryota;SAR;Rhizaria;Cercozoa;Imbricatea	0	0	0	0	1	0	4	1	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	1	0	0	0	0
+9471	Incertae Sedis	root;Eukaryota;SAR;Rhizaria;Cercozoa;Incertae Sedis	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+9482	Novel Clade 12	root;Eukaryota;SAR;Rhizaria;Cercozoa;Novel Clade 12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+9483	Novel Clade 2	root;Eukaryota;SAR;Rhizaria;Cercozoa;Novel Clade 2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0
+9485	Novel Clade Gran-1	root;Eukaryota;SAR;Rhizaria;Cercozoa;Novel Clade Gran-1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	18	0	17	0	0	0	0	0	0	0	0	0	0	0	0
+9493	Phaeoconchia	root;Eukaryota;SAR;Rhizaria;Cercozoa;Phaeoconchia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+9503	Phytomyxea	root;Eukaryota;SAR;Rhizaria;Cercozoa;Phytomyxea	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+9514	Thecofilosea	root;Eukaryota;SAR;Rhizaria;Cercozoa;Thecofilosea	0	0	1	0	2	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	3	0	1	0
+9534	Vampyrellidae	root;Eukaryota;SAR;Rhizaria;Cercozoa;Vampyrellidae	1	0	0	0	10	0	0	0	0	1	0	2	2	4	3	0	1	1	2	1	0	2	3	2	0	0	1	1	0	4	20	2	0	1	0
+9539	uncultured	root;Eukaryota;SAR;Rhizaria;Cercozoa;uncultured	13	1	1	6	2	2	6	3	0	1	0	1	2	5	7	1	1	3	4	1	5	4	4	8	3	0	2	1	0	5	29	6	0	0	1
+9542	Acantharia	root;Eukaryota;SAR;Rhizaria;Retaria;Acantharia	10	3	7	13	15	2	16	0	0	7	3	15	11	7	5	1	6	7	8	1	9	7	14	40	28	4	11	14	7	29	132	22	13	15	100
+9562	Foraminifera	root;Eukaryota;SAR;Rhizaria;Retaria;Foraminifera	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+9591	Polycystinea	root;Eukaryota;SAR;Rhizaria;Retaria;Polycystinea	33	10	7	31	50	5	8	0	1	1	0	3	14	46	17	0	0	0	2	3	10	8	3	135	42	7	23	23	20	111	480	18	19	121	72
+9626	RAD A	root;Eukaryota;SAR;Rhizaria;Retaria;RAD A	1	0	0	5	1	1	2	0	2	1	1	1	0	0	7	5	2	4	0	1	0	12	2	10	2	1	2	7	1	20	15	2	1	1	0
+9627	RAD B	root;Eukaryota;SAR;Rhizaria;Retaria;RAD B	11	1	2	3	3	7	83	325	51	148	2	5	4	1	378	27	2	1	1	1	2	3	715	20	18	2	123	17	10	507	725	77	277	761	431
+9632	CH1-2B-3	root;Eukaryota;SAR;Stramenopiles;Bicosoecida;CH1-2B-3	0	0	2	0	6	1	1	0	0	1	0	2	7	12	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	2	0	2	0	0	0
+9637	LG08-10	root;Eukaryota;SAR;Stramenopiles;Bicosoecida;LG08-10	0	0	0	0	1	0	0	0	0	1	0	0	8	24	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	2	0	0	0
+9643	uncultured	root;Eukaryota;SAR;Stramenopiles;Bicosoecida;uncultured	1	0	0	0	0	2	3	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0	0
+9676	uncultured	root;Eukaryota;SAR;Stramenopiles;Labyrinthulomycetes;uncultured	0	0	0	0	0	0	4	0	0	1	0	0	0	2	0	0	1	0	0	0	0	0	0	0	0	0	0	2	0	0	0	4	0	1	0
+9680	MAST-12A	root;Eukaryota;SAR;Stramenopiles;MAST-12;MAST-12A	0	0	0	0	1	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2	0
+9683	MAST-12D	root;Eukaryota;SAR;Stramenopiles;MAST-12;MAST-12D	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0
+9686	MAST-1A	root;Eukaryota;SAR;Stramenopiles;MAST-1;MAST-1A	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+9689	MAST-1D	root;Eukaryota;SAR;Stramenopiles;MAST-1;MAST-1D	0	0	0	0	0	0	5	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+9693	MAST-22B	root;Eukaryota;SAR;Stramenopiles;MAST-22;MAST-22B	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+9698	MAST-3A	root;Eukaryota;SAR;Stramenopiles;MAST-3;MAST-3A	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	3	10	1
+9702	MAST-3E	root;Eukaryota;SAR;Stramenopiles;MAST-3;MAST-3E	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+9705	MAST-3I	root;Eukaryota;SAR;Stramenopiles;MAST-3;MAST-3I	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+9706	MAST-3J	root;Eukaryota;SAR;Stramenopiles;MAST-3;MAST-3J	0	0	0	0	0	0	1	1	0	0	47	0	0	0	0	0	0	0	0	0	0	0	0	0	19	0	0	13	0	0	0	0	0	0	0
+9722	MAST-8D	root;Eukaryota;SAR;Stramenopiles;MAST-8;MAST-8D	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+9729	Chrysomerophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Chrysomerophyceae	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+9733	Chrysophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Chrysophyceae	58	2	3	1	5	0	237156	32936	1489	1766	16890	336	3571	3758	54054	55345	2427	182	45	36	14	50	42874	85	3757	428	4258	742	60	5314	29201	5	7947	963	945
+9785	Bacillariophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Diatomea;Bacillariophytina;Bacillariophyceae	476	49	10	124	16	28	304	320	116	0	15	18	257	149	198	450	5495	8	8	16	30	209	83	2122	12771	1383	36571	33680	18901	108874	67918	159	103505	171365	16231
+9842	Mediophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Diatomea;Bacillariophytina;Mediophyceae	27	2	1	7	68	9	1875	75	22	4	18	7	39	54	833	24	27	0	2	5	11	5	80	107	148	8	135	198	158	1229	2541	27	2393	3765	1079
+9942	Dictyochophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Dictyochophyceae	0	0	4	0	0	0	23	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	5	0	1	1	1	1	32	7	3	0
+9969	MOCH-2	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;MOCH-2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+9981	Phaeophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Phaeophyceae	41	0	4	4	3	3	15307	19734	7612	8	3	1	2	1	6505	4481	4	2	0	372	9	3	25	27	3	1	47	0	0	169	132	1	20347	33	5660
+10032	Phaeothamniophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Phaeothamniophyceae	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+10047	Raphidophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Raphidophyceae	384	153	798	17	2211	627	21703	8466	3146	79	3463	376	845	2411	12844	5363	284	10	9	154	12	154	1487	65	383	15	455	200	66	997	7862	1931	7565	2844	5042
+10103	Placididea	root;Eukaryota;SAR;Stramenopiles;Placididea	17066	4995	14830	36	14981	679	1170	307	59	10	22377	65528	3015	2967	1501	46	127	3702	321	257	2	18	2	468	45307	199	6947	4490	242	4253	10702	7699	4644	335	425
+11089	Deep Sea Euryarchaeotic Group(DSEG)	root;Archaea;Aenigmarchaeota;Deep Sea Euryarchaeotic Group(DSEG)	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+12829	Hildenbrandiophycidae	root;Eukaryota;Archaeplastida;Rhodophyceae;Florideophycidae;Hildenbrandiophycidae	4	1	1	21	8	5	11	2	1	1	5	18	6	9	49	7	4	2	4	3	15	45	26	52	4	4	7	6	4	51	110	7	7	12	4
+13732	Picomonadida	root;Eukaryota;Picozoa;Picomonadida	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0
+13822	ANT37-16	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;ANT37-16	0	0	0	0	0	0	0	0	0	0	0	0	1	29	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+13853	Eustigmatophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Eustigmatophyceae	0	0	0	0	0	0	27	3	0	0	1	0	1	0	5	7	2	0	0	0	2	0	1	1	0	0	2	0	2	1	6	0	0	1	2
+13868	Pinguiophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Pinguiophyceae	0	0	0	1	0	0	15	1	0	0	1	0	1	0	2	1	0	2	0	0	1	0	2	1	0	0	0	0	1	1	2	0	0	1	1
+13887	Schizocladiophyceae	root;Eukaryota;SAR;Stramenopiles;Ochrophyta;Schizocladiophyceae	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+14398	Limnochordia	root;Bacteria;Firmicutes;Limnochordia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+24412	Acetothermiia	root;Bacteria;Acetothermia;Acetothermiia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+25536	Sericytochromatia	root;Bacteria;Cyanobacteria;Sericytochromatia	0	2	1	1	2	1	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+25538	Dadabacteriia	root;Bacteria;Dadabacteria;Dadabacteriia	0	0	0	0	0	0	0	0	0	0	0	1	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+25542	Babeliae	root;Bacteria;Dependentiae;Babeliae	0	0	0	0	0	1	1	0	0	0	0	0	0	0	2	0	1	1	3	2	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+25683	Halanaerobiia	root;Bacteria;Halanaerobiaeota;Halanaerobiia	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	3	1	0	0
+25702	Hydrogenedentia	root;Bacteria;Hydrogenedentes;Hydrogenedentia	1	0	1	4	0	0	6	6	0	0	2	0	1	0	1	3	0	1	4	0	3	0	1	0	0	0	0	0	0	0	1	1	0	0	1
+25753	ABY1	root;Bacteria;Patescibacteria;ABY1	0	0	0	2	0	0	0	1	1	0	0	2	0	0	0	0	0	0	0	1	0	0	0	3	0	0	1	0	0	0	5	2	1	1	0
+25763	CPR2	root;Bacteria;Patescibacteria;CPR2	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+25764	Gracilibacteria	root;Bacteria;Patescibacteria;Gracilibacteria	0	0	0	1	0	0	8	0	1	1	0	3	8	0	3	0	0	0	211	0	1	0	480	1	10	0	0	1	9	0	10	0	1	12	6
+25772	Microgenomatia	root;Bacteria;Patescibacteria;Microgenomatia	0	0	0	0	0	0	0	2	0	0	1	0	0	1	3	0	1	0	0	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0
+25786	Parcubacteria	root;Bacteria;Patescibacteria;Parcubacteria	5	1	7	5	0	1	6	2	1	10	7	47	46	76	118	1	3	0	3	1	6	31	18	0	0	0	1	0	0	0	0	0	0	3	0
+25821	Saccharimonadia	root;Bacteria;Patescibacteria;Saccharimonadia	0	0	0	0	0	0	0	2	0	1	0	2	0	0	0	0	0	0	2	0	1	0	0	0	0	0	0	0	0	0	1	2	0	1	0
+26883	Magnetococcia	root;Bacteria;Proteobacteria;Magnetococcia	2	0	0	0	1	0	0	0	0	0	0	0	0	0	2	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+42920	Heimdallarchaeia	root;Archaea;Asgardarchaeota;Heimdallarchaeia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0
+42927	Nitrososphaeria	root;Archaea;Crenarchaeota;Nitrososphaeria	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+42975	Halobacteria	root;Archaea;Halobacterota;Halobacteria	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+43112	Nanoarchaeia	root;Archaea;Nanoarchaeota;Nanoarchaeia	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+43173	Abditibacteria	root;Bacteria;Abditibacteriota;Abditibacteria	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+43179	Acidobacteriae	root;Bacteria;Acidobacteriota;Acidobacteriae	5	0	3	0	0	0	6	8	1	1	0	0	4	0	3	3	5	0	1	0	4	1	1	0	0	0	0	0	0	1	0	2	0	0	0
+43213	Aminicenantia	root;Bacteria;Acidobacteriota;Aminicenantia	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+43215	Blastocatellia	root;Bacteria;Acidobacteriota;Blastocatellia	2	0	0	5	0	0	0	2	0	0	0	5	0	2	1	3	1	2	1	0	10	4	0	3	0	0	2	1	0	1	12	0	0	3	4
+43254	Subgroup 21	root;Bacteria;Acidobacteriota;Subgroup 21	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	3	0	0	0
+43255	Subgroup 22	root;Bacteria;Acidobacteriota;Subgroup 22	0	1	0	0	0	0	0	2	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0
+43259	Thermoanaerobaculia	root;Bacteria;Acidobacteriota;Thermoanaerobaculia	2	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+43267	Vicinamibacteria	root;Bacteria;Acidobacteriota;Vicinamibacteria	0	0	1	9	0	1	3	0	0	1	1	3	1	0	2	1	1	1	2	1	2	1	3	0	0	0	0	0	0	2	4	2	1	2	1
+43280	Acidimicrobiia	root;Bacteria;Actinobacteriota;Acidimicrobiia	4	4	19	4	0	1	137	572	58	64	0	98	2651	4	79	4334	453	4	22	12	3	15	77	6	0	0	5	158	0	36	20	2	39	8	40
+43309	Actinobacteria	root;Bacteria;Actinobacteriota;Actinobacteria	84	73	70	10	10	30	502	106	73	84	7	16	8	16	26	59	3	3	28	32	5	8	21	6	12	5	12	4	5	4	35	14	34	38	6
+43762	Coriobacteriia	root;Bacteria;Actinobacteriota;Coriobacteriia	0	0	0	2	1	1	0	0	1	1	1	0	0	0	2	0	1	0	1	0	3	0	0	1	0	0	0	0	0	0	2	0	1	0	1
+43801	Rubrobacteria	root;Bacteria;Actinobacteriota;Rubrobacteria	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+43805	Thermoleophilia	root;Bacteria;Actinobacteriota;Thermoleophilia	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0
+43823	WCHB1-81	root;Bacteria;Actinobacteriota;WCHB1-81	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0
+43825	Aerophobia	root;Bacteria;Aerophobota;Aerophobia	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+43863	Fimbriimonadia	root;Bacteria;Armatimonadota;Fimbriimonadia	0	0	0	0	0	0	2	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+43869	Bacteroidia	root;Bacteria;Bacteroidota;Bacteroidia	191887	126936	164458	77541	76751	91623	19242	23545	13593	44757	84916	207381	177828	370342	58076	68858	69042	122808	47174	120160	27835	262272	26171	27488	63881	23627	27541	123534	18300	62506	179259	252665	125092	66660	6527
+44366	Chlorobia	root;Bacteria;Bacteroidota;Chlorobia	0	0	0	0	0	0	0	0	1	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0
+44376	Ignavibacteria	root;Bacteria;Bacteroidota;Ignavibacteria	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+44390	Kapabacteria	root;Bacteria;Bacteroidota;Kapabacteria	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	1	1	0	1	0
+44402	Rhodothermia	root;Bacteria;Bacteroidota;Rhodothermia	0	0	1	0	0	0	23	8	46	0	1	0	4	0	41	64	59	0	7	8	0	1	0	0	4	0	0	0	2	0	0	0	4	7	0
+44431	Bdellovibrionia	root;Bacteria;Bdellovibrionota;Bdellovibrionia	3	0	1	1	77	24	261	22	4	863	19366	2621	29084	48345	181	594	1293	80	62	44	13	12	149	3	4	1	5	77	1	0	0	11	2	9	20
+44443	Oligoflexia	root;Bacteria;Bdellovibrionota;Oligoflexia	1	0	1	0	2	4	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	3	1	0	1	0	1	0	0	1	0	0	0
+44457	Caldatribacteriia	root;Bacteria;Caldatribacteriota;Caldatribacteriia	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+44461	JS1	root;Bacteria;Caldatribacteriota;JS1	0	1	0	2	0	0	0	0	0	0	0	1	0	2	0	1	0	0	1	0	0	0	1	1	0	1	0	0	1	1	3	3	0	1	0
+44538	Cloacimonadia	root;Bacteria;Cloacimonadota;Cloacimonadia	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+44556	Coprothermobacteria	root;Bacteria;Coprothermobacterota;Coprothermobacteria	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+44560	Cyanobacteriia	root;Bacteria;Cyanobacteria;Cyanobacteriia	162146	74534	90305	345050	82393	71270	298343	114735	88967	42996	43594	267418	79972	120234	1159936	230488	162250	109856	133544	152138	200273	646166	636860	624605	164152	64335	266194	220679	154367	1129972	1233076	139511	254370	317452	154293
+44854	Vampirivibrionia	root;Bacteria;Cyanobacteria;Vampirivibrionia	7	2	3	18	6	5	8	8	5	3	6	16	6	0	22	336	4	6	14	21	13	29	18	20	4	4	19	11	9	15	32	13	5	27	7
+44865	Deferribacteres	root;Bacteria;Deferribacterota;Deferribacteres	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+44882	Deinococci	root;Bacteria;Deinococcota;Deinococci	1	0	0	0	0	0	6	16	22	0	1	0	0	1	65	0	33	1	6	109	3	0	26	0	0	0	0	2	0	5	3	1	0	0	1
+44910	Desulfobacteria	root;Bacteria;Desulfobacterota;Desulfobacteria	0	1	0	3	2	0	2	3	0	1	0	2	3	7	1	0	0	4	3	1	0	0	1	1	0	0	3	0	0	5	2	3	0	0	0
+44955	Desulfobulbia	root;Bacteria;Desulfobacterota;Desulfobulbia	0	0	2	4	0	2	0	0	0	0	0	0	0	1	2	3	6	3	1	1	4	1	1	0	0	1	0	0	0	7	3	0	0	0	1
+44985	Desulfovibrionia	root;Bacteria;Desulfobacterota;Desulfovibrionia	0	0	0	2	0	2	1	0	0	0	0	1	0	0	0	1	0	1	1	2	0	1	1	0	0	0	1	1	0	0	0	1	0	0	0
+45011	Desulfuromonadia	root;Bacteria;Desulfobacterota;Desulfuromonadia	3	0	0	4	0	1	1	0	2	0	120	1	3	0	2	118	66	0	0	3	0	1	0	3	1	2	1	414	0	0	2	1	0	0	1
+45044	Dissulfuribacteria	root;Bacteria;Desulfobacterota;Dissulfuribacteria	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45053	Syntrophia	root;Bacteria;Desulfobacterota;Syntrophia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45060	Syntrophobacteria	root;Bacteria;Desulfobacterota;Syntrophobacteria	0	0	0	0	0	2	1	0	0	1	0	1	4	2	1	0	1	1	2	0	0	2	4	0	0	0	0	0	0	0	0	0	0	0	1
+45087	uncultured	root;Bacteria;Desulfobacterota;uncultured	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+45103	Endomicrobia	root;Bacteria;Elusimicrobiota;Endomicrobia	30432	23106	64591	1348	37183	88826	71410	19925	30235	25709	76420	48286	28234	32136	247082	61185	76692	25091	24918	94286	54450	322714	332314	64133	45752	21301	47586	18822	85343	37303	50708	107415	7871	22029	50518
+45126	Fibrobacteria	root;Bacteria;Fibrobacterota;Fibrobacteria	5	0	1	11	5	1	2	1	2	0	0	4	3	4	12	2	3	1	2	1	14	5	4	5	0	1	6	0	1	6	45	7	2	4	7
+45668	D8A-2	root;Bacteria;Firmicutes;D8A-2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45669	Desulfitobacteriia	root;Bacteria;Firmicutes;Desulfitobacteriia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+45687	Desulfotomaculia	root;Bacteria;Firmicutes;Desulfotomaculia	0	0	0	0	0	0	0	3	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45795	Symbiobacteriia	root;Bacteria;Firmicutes;Symbiobacteriia	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0
+45810	TSAC18	root;Bacteria;Firmicutes;TSAC18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	5	0	0	0	0
+45826	Thermoanaerobacteria	root;Bacteria;Firmicutes;Thermoanaerobacteria	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45845	Thermovenabulia	root;Bacteria;Firmicutes;Thermovenabulia	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45856	Fusobacteriia	root;Bacteria;Fusobacteriota;Fusobacteriia	2	0	0	0	4	0	3	0	1	8	0	0	0	0	0	0	0	1	0	1	0	0	0	3	0	0	0	0	0	1	0	2	0	1	0
+45875	BD2-11 terrestrial group	root;Bacteria;Gemmatimonadota;BD2-11 terrestrial group	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45876	Gemmatimonadetes	root;Bacteria;Gemmatimonadota;Gemmatimonadetes	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+45888	PAUC43f marine benthic group	root;Bacteria;Gemmatimonadota;PAUC43f marine benthic group	0	0	0	0	0	0	12	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1
+45892	Latescibacteria	root;Bacteria;Latescibacterota;Latescibacteria	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+45898	Methylomirabilia	root;Bacteria;Methylomirabilota;Methylomirabilia	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	2	0	0	0	2
+45910	Myxococcia	root;Bacteria;Myxococcota;Myxococcia	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	1	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	1	0
+45932	Polyangia	root;Bacteria;Myxococcota;Polyangia	29	1	8	42	16	20	128	241	6	7	6	41	22	10	5	475	225	35	36	10	27	12	15	13	19	12	18	8	10	8	46	24	7	31	13
+45973	bacteriap25	root;Bacteria;Myxococcota;bacteriap25	1	0	1	6	0	1	1	0	0	0	0	1	38	236	4	0	2	0	11	4	7	1	3	3	1	0	0	0	0	0	18	3	0	0	0
+45978	Nitrospinia	root;Bacteria;Nitrospinota;Nitrospinia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45994	Nitrospiria	root;Bacteria;Nitrospirota;Nitrospiria	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+45998	Thermodesulfovibrionia	root;Bacteria;Nitrospirota;Thermodesulfovibrionia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+46007	Dojkabacteria	root;Bacteria;Patescibacteria;Dojkabacteria	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+46017	028H05-P-BN-P5	root;Bacteria;Planctomycetota;028H05-P-BN-P5	0	0	0	0	0	0	1	34	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	2	0
+46018	BD7-11	root;Bacteria;Planctomycetota;BD7-11	417	289	300	7	8	14	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+46019	Brocadiae	root;Bacteria;Planctomycetota;Brocadiae	0	0	0	0	0	2	0	0	1	0	0	0	1	0	0	0	0	0	0	0	2	2	1	1	0	0	0	0	0	1	0	0	0	0	1
+46032	OM190	root;Bacteria;Planctomycetota;OM190	0	0	0	3	2	0	17	6	61	2	2	2	0	1	5194	237	131	3	0	5	14	3	1	1	4	3	3	5	2	4	0	62	62	6	2
+46033	Phycisphaerae	root;Bacteria;Planctomycetota;Phycisphaerae	20	16	18	5	0	0	1	154	0	1	0	1	1	1	29	2885	93	2	3	4	1	3	7	0	1	0	8	3	0	32	0	17	2	6	0
+46069	Pla3 lineage	root;Bacteria;Planctomycetota;Pla3 lineage	1	0	0	1	0	0	0	18	2	0	0	0	0	1	0	0	0	0	0	0	1	1	0	0	0	0	0	2	0	0	0	0	0	5	1
+46070	Pla4 lineage	root;Bacteria;Planctomycetota;Pla4 lineage	1	1	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	3	1	0	0	0	0	0	0	0	0	0
+46071	Planctomycetes	root;Bacteria;Planctomycetota;Planctomycetes	2209	148	5059	234	46	43	162	3004	532	20	509	1590	566	455	9507	5184	10813	807	6284	944	393	49	2309	165	3612	200	1346	6233	1639	740	144	1284	1821	1243	161
+46125	vadinHA49	root;Bacteria;Planctomycetota;vadinHA49	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+46588	Brachyspirae	root;Bacteria;Spirochaetota;Brachyspirae	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+46599	Leptospirae	root;Bacteria;Spirochaetota;Leptospirae	1	0	0	1	0	0	0	1	1	0	0	0	0	0	5	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	0	0	0	1
+46608	MVP-15	root;Bacteria;Spirochaetota;MVP-15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+46609	Spirochaetia	root;Bacteria;Spirochaetota;Spirochaetia	5	0	3	2	1	0	1	1	0	0	0	0	2	1	1	1	0	1	0	1	2	0	0	2	1	0	0	1	0	4	13	4	0	3	2
+46629	Sumerlaeia	root;Bacteria;Sumerlaeota;Sumerlaeia	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+46636	Synergistia	root;Bacteria;Synergistota;Synergistia	0	0	1	1	0	1	0	0	1	1	0	2	0	1	0	2	1	0	1	0	1	1	1	0	0	0	0	0	0	0	1	0	0	0	0
+46699	Chlamydiae	root;Bacteria;Verrucomicrobiota;Chlamydiae	2	0	699	0	0	0	15	1	32	4	48	1	5392	14046	24	2	34	3	4	6	4	1	5	3	76	13	72	51	24	38	35	15	87	72	15
+46732	Kiritimatiellae	root;Bacteria;Verrucomicrobiota;Kiritimatiellae	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	2	0	1	0	0	0	0	0	0	0	0	0	0	0	1	2	0	0	0
+46741	Lentisphaeria	root;Bacteria;Verrucomicrobiota;Lentisphaeria	0	0	0	0	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+46766	Omnitrophia	root;Bacteria;Verrucomicrobiota;Omnitrophia	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	2	1	0	0	0
+46771	Verrucomicrobiae	root;Bacteria;Verrucomicrobiota;Verrucomicrobiae	46	0	94	0	8	16	118	172	4	6	6	17	34076	58529	40	181	70	20	128	47	30	11	10	1	6	2	3	0	12	3	14	72	4	13	1
+46853	Incertae Sedis	root;Eukaryota;Amorphea;Amoebozoa;Archamoebae;Incertae Sedis	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+46872	Discosea	root;Eukaryota;Amorphea;Amoebozoa;Discosea	59795	5345	15924	33	131	1036	2	51140	0	1	23	0	2	1	16270	137	1167	1	1	0	1	38	18	5	7967	27	59	13905	1397	1336	59	5948	11681	2714	4103
+46897	LEMD267	root;Eukaryota;Amorphea;Amoebozoa;Gracilipodida;LEMD267	1	0	0	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+46925	Protosporangiidae	root;Eukaryota;Amorphea;Amoebozoa;Protosporangiida;Protosporangiidae	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0
+46932	Labyrinthulomycetes	root;Eukaryota;Amorphea;Amoebozoa;SAR;Stramenopiles;Labyrinthulomycetes	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	1	0
+46936	Tubulinea	root;Eukaryota;Amorphea;Amoebozoa;Tubulinea	2498	24386	23974	10	171	4	1	0	7983	4	0	2	2	1	1	10	0	1	3	0	0	60	45	539	18697	1349	1045	12218	2418	10931	53906	18674	8825	3262	139
+46962	Choanoflagellida	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Choanoflagellata;Choanoflagellida	36	1	6	2	3	3	3	1	0	1	0	0	0	0	3279	318	0	3	1	1	6	34	100	5574	20208	10403	36451	16749	11805	10932	34590	32	9268	7616	638
+47000	Filasterea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Choanoflagellata;Filasterea	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	1	0	1	0	1	0	1	3	0	2	0	0
+47005	Ichthyosporea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Choanoflagellata;Ichthyosporea	0	0	0	1	1	0	3	0	0	1	0	1	0	0	7	2	0	1	0	0	1	0	3	4	4	0	2	4	1	1	10	0	2	2	1
+47031	Holothuroidea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Ambulacraria;Echinodermata;Holothuroidea	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+47047	Appendicularia	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Chordata;Tunicata;Appendicularia	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+47050	Ascidiacea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Chordata;Tunicata;Ascidiacea	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+47072	Actinopterygii	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Chordata;Vertebrata;Gnathostomata;Euteleostomi;Actinopterygii	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	0	1	0
+47085	Crocodylia	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Chordata;Vertebrata;Gnathostomata;Euteleostomi;Tetrapoda;Crocodylia	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	4	1	0	0	0	0	0	3	1	1	3	0
+47087	Mammalia	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Deuterostomia;Chordata;Vertebrata;Gnathostomata;Euteleostomi;Tetrapoda;Mammalia	0	0	0	1	0	1	1	0	1	14	2	2	2	0	0	0	0	0	3	1	0	0	0	0	0	0	0	0	0	1	3	0	5	1	1
+47091	Sagittoidea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Chaetognatha;Sagittoidea	0	0	0	0	0	1	3	0	0	0	0	1	0	0	5	0	0	1	2	0	0	2	0	3	0	0	0	0	0	1	9	1	0	0	1
+47098	Arachnida	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Chelicerata;Arachnida	29	11	7	163	24	23	59	13	1	24	11	52	15	11	128	33	33	49	65	57	419	76	41	70	18	6	30	26	25	60	264	96	28	46	98
+47111	Pycnogonida	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Chelicerata;Pycnogonida	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	3	0	0	0	0
+47120	Malacostraca	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Crustacea;Malacostraca	1	0	1	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	0	0	1	0	0	0	0	0	0	0	1	0	1	0	0
+47128	Maxillopoda	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Crustacea;Maxillopoda	7	1	1	5	2	1	5	1	0	1	1	1	0	1	3	0	0	1	8	2	5	6	4	6	1	3	3	2	0	5	3	2	2	3	0
+47153	Ostracoda	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Crustacea;Ostracoda	1	0	0	4	1	1	3	2	0	0	0	1	0	0	1	0	2	1	2	0	7	4	2	2	0	0	4	2	0	2	4	1	1	2	6
+47163	Ellipura	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Hexapoda;Ellipura	5	1	0	4	1	1	3	2	0	0	2	1	0	0	12	0	2	1	1	1	4	3	4	10	1	0	7	1	3	4	42	5	3	5	3
+47166	Insecta	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Hexapoda;Insecta	283	68	227	28	958	336	34	6	4	22	9	98	313	851	35	3	7	5	9	5	39	317	413	21	1	2	6	8	4	11	56	634	11	19	20
+47211	Diplopoda	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Arthropoda;Myriapoda;Diplopoda	1	0	0	0	0	0	0	0	0	0	0	0	0	0	5	0	0	0	0	0	4	0	0	1	1	1	0	0	0	0	5	2	0	0	0
+47217	Chromadorea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Nematozoa;Nematoda;Chromadorea	836	325	328	2360	451	371	1952	289	207	290	501	2222	417	495	9723	1263	880	818	730	436	1161	8869	6682	3458	403	236	965	1088	474	4319	13646	692	491	735	600
+47230	Enoplea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Nematozoa;Nematoda;Enoplea	0	0	2	3	1	0	3	0	3	14	1	7	456	456	13	0	4	5	0	2	6	2	4	4	1	1	7	5	0	0	9	2	0	0	2
+47258	Eutardigrada	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Tardigrada;Eutardigrada	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+47261	Heterotardigrada	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Tardigrada;Heterotardigrada	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+47268	Eoacanthocephala	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Acanthocephala;Eoacanthocephala	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+47274	Clitellata	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Annelida;Clitellata	0	0	0	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+47288	Polychaeta	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Annelida;Polychaeta	0	1	1	6	3	5	5	1	3	1	0	1	1	0	3	0	3	1	0	0	3	1	5	5	3	2	1	1	1	5	11	5	1	2	2
+47343	Rhynchonelliformea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Lophophorata;Brachiopoda;Rhynchonelliformea	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	2	0	0	0	0	0
+47351	Bivalvia	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Mollusca;Bivalvia	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	3	0	0	0	0	0	0	0	0	2	1	0
+47375	Gastropoda	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Mollusca;Gastropoda	12	4	1	20	11	9	19	9	4	6	5	14	8	1	17	5	7	14	25	8	25	5	9	10	3	5	9	1	5	10	25	11	1	10	9
+47399	Cestoda	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Platyhelminthes;Cestoda	0	0	1	0	0	1	12	6	2	1	11	0	0	0	3	2	1	1	0	0	1	0	1	0	0	1	0	0	0	0	1	3	3	5	5
+47421	Monogenea	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Platyhelminthes;Monogenea	0	0	0	0	0	0	0	0	0	0	0	1	0	0	7	1	1	1	0	1	0	1	2	1	0	0	0	0	0	4	8	1	1	0	1
+47441	Rhabditophora	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Platyhelminthes;Rhabditophora	0	0	0	3	2	0	2	0	0	0	0	0	2	0	2	1	0	0	0	0	0	2	1	0	0	0	1	0	0	0	2	0	5	0	0
+47459	Trematoda	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Platyhelminthes;Trematoda	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0	1	2	0	0	1	0	0	0	0	0	1	2	1	0	0	0
+47480	Acoela	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Xenacoelomorpha;Acoelomorpha;Acoela	0	0	0	2	1	0	2	0	0	1	0	0	0	0	9	0	0	0	0	0	0	2	1	2	1	0	0	4	0	6	13	6	0	1	1
+47485	Anthozoa	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Cnidaria;Anthozoa	0	0	0	1	1	0	1	0	0	0	0	1	1	0	1	0	0	0	0	0	1	1	1	1	0	0	0	2	0	0	6	1	0	1	1
+47498	Hydrozoa	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Cnidaria;Hydrozoa	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	1	0	5	1	1	10	0	3	0	10
+47507	Myxozoa	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Cnidaria;Myxozoa	0	0	0	4	2	1	3	0	0	1	0	0	0	3	3	2	0	0	0	0	3	1	2	7	0	0	3	1	1	10	20	2	0	0	1
+47513	Scyphozoa	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Cnidaria;Scyphozoa	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+47548	Demospongiae	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Porifera;Demospongiae	1	0	0	0	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	2	0	0	0	1	0	0	0	0	0	0	1	0
+47565	Homoscleromorpha	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Porifera;Homoscleromorpha	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+47590	Chytridiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Chytridiomycota;Incertae Sedis;Chytridiomycetes	15	3	4	17	11	22	211	10	2	54	0	8	1	2	878	65	4	27	16	0	4	11	83	189	523	74	676	651	537	199	1526	430	450	459	123
+47658	Incertae Sedis	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Cryptomycota;Incertae Sedis;Incertae Sedis	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	3	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+47674	Arthoniomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Arthoniomycetes	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+47685	Dothideomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Dothideomycetes	1	0	4	7	0	1	3	7	25	3	2	4	3	1	4	6	0	3	4	4	13	1	988	8	16	2	5	40	8	10	88	7	14	7	11
+47931	Eurotiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Eurotiomycetes	2	1	1	4	3	0	1	0	0	0	0	1	1	13	3	0	1	0	3	0	8	5	2	1	0	0	2	1	0	2	4	7	1	3	0
+48090	Lecanoromycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Lecanoromycetes	0	0	0	1	0	2	2	0	0	2	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	0	1	1	0	0	3	4	0	0	0
+48266	Leotiomyceta Incertae Sedis	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Leotiomyceta Incertae Sedis	1	0	0	2	1	1	7	2	0	2	1	3	20	31	23	5	2	2	3	2	0	13	14	597	360	21	12	88	28	1095	1638	1	64	11	102
+48270	Leotiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Leotiomycetes	1	0	0	0	0	0	1	0	0	1	0	0	0	2	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	1	2	0	0	0
+48518	Sordariomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Sordariomycetes	1	0	1	3	2	1	2	0	0	2	0	2	2	0	3	0	0	1	1	1	0	1	1	0	0	0	1	1	1	2	4	6	0	1	0
+48774	Xylobotryomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Pezizomycotina;Xylobotryomycetes	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+48784	Saccharomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Saccharomycotina;Saccharomycetes	11	2	2	19	8	6	10	3	4	7	0	10	16	9	13	7	15	7	14	8	16	1	5	18	5	4	3	2	11	14	32	12	3	15	7
+48914	Taphrinomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Ascomycota;Taphrinomycotina;Taphrinomycetes	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	3	1	0	0	0
+48922	Agaricomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Agaricomycotina;Agaricomycetes	219	26	39	568	172	103	512	135	36	59	84	167	63	128	284	206	61	248	231	57	235	294	239	162	37	60	135	98	48	135	627	208	68	135	180
+49346	Tremellomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Agaricomycotina;Tremellomycetes	3	1	2	16	5	1	9	1	2	0	1	11	7	3	31	6	2	3	6	5	15	6	15	2694	6353	930	317	1278	700	3319	6016	67	1635	243	456
+49419	Wallemiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Agaricomycotina;Wallemiomycetes	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+49424	Agaricostilbomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Pucciniomycotina;Agaricostilbomycetes	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	23	0	8	41	11
+49458	Cystobasidiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Pucciniomycotina;Cystobasidiomycetes	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+49480	Microbotryomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Pucciniomycotina;Microbotryomycetes	8	0	0	8	3	0	5	2	0	1	0	7	5	1	20	2	1	2	3	1	13	15	9	22	1	0	1	7	2	11	53	3	1	3	6
+49526	Pucciniomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Pucciniomycotina;Pucciniomycetes	0	0	0	0	1	2	0	0	0	0	0	0	0	1	13	3	0	0	0	3	2	0	0	2	3	0	0	7	0	4	12	15	1	5	8
+49593	Tritirachiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Pucciniomycotina;Tritirachiomycetes	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+49598	uncultured	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Pucciniomycotina;uncultured	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0
+49600	Exobasidiomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Ustilaginomycotina;Exobasidiomycetes	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	3	1	0	0	0	0	1	0	0	0	0	0
+49637	Malasseziomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Ustilaginomycotina;Malasseziomycetes	0	0	0	5	0	0	2	0	0	0	0	1	0	0	2	2	1	2	1	0	7	3	0	5	0	0	2	0	1	3	17	3	0	6	5
+49645	Ustilaginomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Basidiomycota;Ustilaginomycotina;Ustilaginomycetes	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+49669	Entorrhizomycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Dikarya;Dikarya Incertae Sedis;Entorrhizomycetes	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+49683	Glomeromycetes	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Mucoromycota;Glomeromycotina;Glomeromycetes	0	0	0	0	0	1	4	0	0	1	0	0	1	1	5	0	0	1	0	0	0	0	1	2	0	0	0	0	2	0	4	3	0	4	1
+49724	Incertae Sedis	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Mucoromycota;Mortierellomycotina;Incertae Sedis	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	3	0	0	0	2
+49731	Incertae Sedis	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Mucoromycota;Mucoromycotina;Incertae Sedis	0	0	0	0	0	0	62	4	0	1	7	3	1	1	7	10	0	0	0	0	0	0	1	0	0	0	1	0	0	2	19	0	0	0	3
+49833	Incertae Sedis	root;Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Zoopagomycota;Kickxellomycotina;Incertae Sedis	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	1	0	2	10	0	2	56	27	5	68	2	22	15	15
+49907	Diplonemea	root;Eukaryota;Discoba;Discicristata;Euglenozoa;Diplonemea	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0
+49911	Euglenida	root;Eukaryota;Discoba;Discicristata;Euglenozoa;Euglenida	0	0	187	0	0	0	0	0	0	0	17	0	0	0	0	0	476	0	1	0	0	2	4	0	0	0	0	0	0	0	0	80	2	0	0
+49929	Kinetoplastea	root;Eukaryota;Discoba;Discicristata;Euglenozoa;Kinetoplastea	0	0	1	1	2	2	27	83	26	30	3751	114832	152	37	2	29	1	2	3	0	0	0	0	0	0	0	0	0	0	4	16	11056	30	4	0
+49961	Tetramitia	root;Eukaryota;Discoba;Discicristata;Heterolobosea;Tetramitia	0	0	3	12	0	4	6	0	0	1	0	6	0	1	19	0	2	4	4	3	36	0	0	3	0	1	2	1	1	1	14	1	3	1	4
+50045	Campylobacteria	root;Bacteria;Campylobacterota;Campylobacteria	6	0	2	7	2	4	7	0	4	3	0	10	3	0	4	5	1	6	7	10	7	9	0	695	5	37	8	3	2	5	13	5	1	1	1

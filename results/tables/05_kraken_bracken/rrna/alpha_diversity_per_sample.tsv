@@ -1,0 +1,36 @@
+sample	sample_id	life_stage	phase	ploidy	phenotype	treatment	strain_origin	bio_replicate	group	RQN	FA_loading_failed	shannon	genera_observed
+Usand103	103	Male_gametophyte	M	haploid	Sensitive	Infected	Niebla	1	M_S_I	8.2	FALSE	1.943315664412	55
+Usand104	104	Male_gametophyte	M	haploid	Sensitive	Infected	Niebla	2	M_S_I	9.1	FALSE	1.80983185942855	29
+Usand105	105	Male_gametophyte	M	haploid	Sensitive	Infected	Niebla	3	M_S_I	4.1	FALSE	1.89795140233664	52
+Usand106	106	Male_gametophyte	M	haploid	Resistant	Infected	Caleta Lenga	1	M_R_I	7.2	FALSE	2.08430575963403	30
+Usand107	107	Male_gametophyte	M	haploid	Resistant	Infected	Caleta Lenga	2	M_R_I	9.3	FALSE	1.87651672123623	32
+Usand108	108	Male_gametophyte	M	haploid	Resistant	Infected	Caleta Lenga	3	M_R_I	9.5	FALSE	1.72946091100914	34
+Usand57	57	Female_gametophyte	F	haploid	Sensitive	Control	Niebla	1	F_S_C	5.7	FALSE	2.06045093197875	94
+Usand58	58	Female_gametophyte	F	haploid	Sensitive	Control	Niebla	2	F_S_C	7.4	FALSE	2.61543578704397	89
+Usand59	59	Female_gametophyte	F	haploid	Sensitive	Control	Corral	3	F_S_C	6.8	FALSE	2.21363395228494	61
+Usand60	60	Tetrasporophyte	T	diploid	Sensitive	Control	Niebla	1	T_S_C	7.4	FALSE	2.25289996100314	68
+Usand61	61	Tetrasporophyte	T	diploid	Sensitive	Control	Corral	2	T_S_C	7.2	FALSE	2.43018939228575	65
+Usand62	62	Tetrasporophyte	T	diploid	Sensitive	Control	Corral	3	T_S_C	6.6	FALSE	2.48572447114828	84
+Usand64	64	Male_gametophyte	M	haploid	Sensitive	Control	Niebla	2	M_S_C	4.8	FALSE	2.78382455545158	82
+Usand65	65	Male_gametophyte	M	haploid	Sensitive	Control	Niebla	3	M_S_C	4.7	FALSE	2.82793083992701	83
+Usand66	66	Female_gametophyte	F	haploid	Resistant	Control	Caleta Lenga	1	F_R_C	5.8	FALSE	2.46357370852355	116
+Usand67	67	Female_gametophyte	F	haploid	Resistant	Control	Caleta Lenga	2	F_R_C	6.9	FALSE	2.62032761180669	101
+Usand68	68	Female_gametophyte	F	haploid	Resistant	Control	Caleta Lenga	3	F_R_C	5.6	FALSE	2.76976794171952	114
+Usand69	69	Tetrasporophyte	T	diploid	Resistant	Control	Caleta Lenga	1	T_R_C	7	FALSE	2.39968264120203	81
+Usand70	70	Tetrasporophyte	T	diploid	Resistant	Control	Caleta Lenga	2	T_R_C	6.6	FALSE	2.33851907886953	97
+Usand71	71	Tetrasporophyte	T	diploid	Resistant	Control	Caleta Lenga	3	T_R_C	6.8	FALSE	2.47676862611993	70
+Usand72	72	Male_gametophyte	M	haploid	Resistant	Control	Caleta Lenga	1	M_R_C	NA	TRUE	2.14263288590368	65
+Usand73	73	Male_gametophyte	M	haploid	Resistant	Control	Caleta Lenga	2	M_R_C	NA	TRUE	2.25381996817653	74
+Usand74	74	Male_gametophyte	M	haploid	Resistant	Control	Caleta Lenga	3	M_R_C	7.1	FALSE	1.90125295440185	87
+Usand76	76	Female_gametophyte	F	haploid	Sensitive	Infected	Niebla	1	F_S_I	3	FALSE	1.96763360549589	57
+Usand77	77	Female_gametophyte	F	haploid	Sensitive	Infected	Niebla	2	F_S_I	3.2	FALSE	2.17839504039596	45
+Usand78	78	Female_gametophyte	F	haploid	Sensitive	Infected	Corral	3	F_S_I	3.3	FALSE	1.84748457671901	35
+Usand79	79	Female_gametophyte	F	haploid	Resistant	Infected	Caleta Lenga	1	F_R_I	3.2	FALSE	1.98256553768395	53
+Usand80	80	Female_gametophyte	F	haploid	Resistant	Infected	Caleta Lenga	2	F_R_I	3.9	FALSE	2.68918759495076	62
+Usand81	81	Female_gametophyte	F	haploid	Resistant	Infected	Caleta Lenga	3	F_R_I	4.1	FALSE	1.64997369736474	45
+Usand82	82	Tetrasporophyte	T	diploid	Sensitive	Infected	Niebla	1	T_S_I	4.3	FALSE	1.97937691121322	54
+Usand83	83	Tetrasporophyte	T	diploid	Sensitive	Infected	Corral	2	T_S_I	3.4	FALSE	2.20461867833182	61
+Usand84	84	Tetrasporophyte	T	diploid	Sensitive	Infected	Corral	3	T_S_I	3.4	FALSE	2.08498488762668	58
+Usand85	85	Tetrasporophyte	T	diploid	Resistant	Infected	Caleta Lenga	1	T_R_I	5.8	FALSE	2.59569592410886	52
+Usand86	86	Tetrasporophyte	T	diploid	Resistant	Infected	Caleta Lenga	2	T_R_I	6.6	FALSE	2.36234703469855	53
+Usand87	87	Tetrasporophyte	T	diploid	Resistant	Infected	Caleta Lenga	3	T_R_I	10	FALSE	2.15002899239901	40

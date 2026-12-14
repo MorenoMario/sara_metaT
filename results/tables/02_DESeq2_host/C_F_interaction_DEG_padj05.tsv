@@ -1,0 +1,2 @@
+gene	baseMean	log2FoldChange	lfcSE	stat	pvalue	padj	log2FoldChange_ashr	Preferred_name	Description	COG_category	EC	KEGG_ko	KEGG_Pathway	CAZy	PFAMs	Pfam_acc	Pfam_desc	CAZyme_dbCAN
+Gchi|Gchil899	256.36650548563	21.8620655741258	3.32508176723532	6.57489562799634	4.86873079148848e-11	3.68124735144444e-07	21.4137861308999	NA	NA	NA	NA	NA	NA	NA	NA	PF22778	VCPO second helical-bundle domain	NA

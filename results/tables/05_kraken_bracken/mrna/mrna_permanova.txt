@@ -1,0 +1,18 @@
+Permutation test for adonis under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 9999
+
+adonis2(formula = dist_a ~ phase * phenotype * treatment, data = md, permutations = 9999, by = "terms")
+                          Df SumOfSqs      R2       F Pr(>F)    
+phase                      2     7012 0.10806  2.8641 0.0002 ***
+phenotype                  1     2381 0.03670  1.9453 0.0215 *  
+treatment                  1    13173 0.20302 10.7615 0.0001 ***
+phase:phenotype            2     3551 0.05474  1.4507 0.0543 .  
+phase:treatment            2     5541 0.08539  2.2632 0.0009 ***
+phenotype:treatment        1     2221 0.03423  1.8144 0.0307 *  
+phase:phenotype:treatment  2     2852 0.04395  1.1647 0.2059    
+Residual                  23    28154 0.43391                   
+Total                     34    64885 1.00000                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

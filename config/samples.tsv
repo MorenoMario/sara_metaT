@@ -1,0 +1,36 @@
+sample	sample_id	life_stage	phase	ploidy	phenotype	treatment	strain_origin	bio_replicate	group	RQN	FA_loading_failed
+Usand57	57	Female_gametophyte	F	haploid	Sensitive	Control	Niebla	1	F_S_C	5.7	False
+Usand58	58	Female_gametophyte	F	haploid	Sensitive	Control	Niebla	2	F_S_C	7.4	False
+Usand59	59	Female_gametophyte	F	haploid	Sensitive	Control	Corral	3	F_S_C	6.8	False
+Usand60	60	Tetrasporophyte	T	diploid	Sensitive	Control	Niebla	1	T_S_C	7.4	False
+Usand61	61	Tetrasporophyte	T	diploid	Sensitive	Control	Corral	2	T_S_C	7.2	False
+Usand62	62	Tetrasporophyte	T	diploid	Sensitive	Control	Corral	3	T_S_C	6.6	False
+Usand64	64	Male_gametophyte	M	haploid	Sensitive	Control	Niebla	2	M_S_C	4.8	False
+Usand65	65	Male_gametophyte	M	haploid	Sensitive	Control	Niebla	3	M_S_C	4.7	False
+Usand66	66	Female_gametophyte	F	haploid	Resistant	Control	Caleta Lenga	1	F_R_C	5.8	False
+Usand67	67	Female_gametophyte	F	haploid	Resistant	Control	Caleta Lenga	2	F_R_C	6.9	False
+Usand68	68	Female_gametophyte	F	haploid	Resistant	Control	Caleta Lenga	3	F_R_C	5.6	False
+Usand69	69	Tetrasporophyte	T	diploid	Resistant	Control	Caleta Lenga	1	T_R_C	7.0	False
+Usand70	70	Tetrasporophyte	T	diploid	Resistant	Control	Caleta Lenga	2	T_R_C	6.6	False
+Usand71	71	Tetrasporophyte	T	diploid	Resistant	Control	Caleta Lenga	3	T_R_C	6.8	False
+Usand72	72	Male_gametophyte	M	haploid	Resistant	Control	Caleta Lenga	1	M_R_C	NA	True
+Usand73	73	Male_gametophyte	M	haploid	Resistant	Control	Caleta Lenga	2	M_R_C	NA	True
+Usand74	74	Male_gametophyte	M	haploid	Resistant	Control	Caleta Lenga	3	M_R_C	7.1	False
+Usand76	76	Female_gametophyte	F	haploid	Sensitive	Infected	Niebla	1	F_S_I	3.0	False
+Usand77	77	Female_gametophyte	F	haploid	Sensitive	Infected	Niebla	2	F_S_I	3.2	False
+Usand78	78	Female_gametophyte	F	haploid	Sensitive	Infected	Corral	3	F_S_I	3.3	False
+Usand79	79	Female_gametophyte	F	haploid	Resistant	Infected	Caleta Lenga	1	F_R_I	3.2	False
+Usand80	80	Female_gametophyte	F	haploid	Resistant	Infected	Caleta Lenga	2	F_R_I	3.9	False
+Usand81	81	Female_gametophyte	F	haploid	Resistant	Infected	Caleta Lenga	3	F_R_I	4.1	False
+Usand82	82	Tetrasporophyte	T	diploid	Sensitive	Infected	Niebla	1	T_S_I	4.3	False
+Usand83	83	Tetrasporophyte	T	diploid	Sensitive	Infected	Corral	2	T_S_I	3.4	False
+Usand84	84	Tetrasporophyte	T	diploid	Sensitive	Infected	Corral	3	T_S_I	3.4	False
+Usand85	85	Tetrasporophyte	T	diploid	Resistant	Infected	Caleta Lenga	1	T_R_I	5.8	False
+Usand86	86	Tetrasporophyte	T	diploid	Resistant	Infected	Caleta Lenga	2	T_R_I	6.6	False
+Usand87	87	Tetrasporophyte	T	diploid	Resistant	Infected	Caleta Lenga	3	T_R_I	10.0	False
+Usand103	103	Male_gametophyte	M	haploid	Sensitive	Infected	Niebla	1	M_S_I	8.2	False
+Usand104	104	Male_gametophyte	M	haploid	Sensitive	Infected	Niebla	2	M_S_I	9.1	False
+Usand105	105	Male_gametophyte	M	haploid	Sensitive	Infected	Niebla	3	M_S_I	4.1	False
+Usand106	106	Male_gametophyte	M	haploid	Resistant	Infected	Caleta Lenga	1	M_R_I	7.2	False
+Usand107	107	Male_gametophyte	M	haploid	Resistant	Infected	Caleta Lenga	2	M_R_I	9.3	False
+Usand108	108	Male_gametophyte	M	haploid	Resistant	Infected	Caleta Lenga	3	M_R_I	9.5	False

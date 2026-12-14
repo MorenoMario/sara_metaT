@@ -1,0 +1,3 @@
+#!/bin/bash
+# Reemplazo mínimo de wget (n001 no tiene wget): descarga la última URL al directorio actual con curl.
+exec curl -fSL --retry 5 --retry-delay 10 -O "${@: -1}"

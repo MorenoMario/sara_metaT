@@ -1,0 +1,36 @@
+sample_id,life_stage,ploidy,phenotype,treatment,epiphyte,strain_origin,bio_replicate,group,organisms_expected,well,conc_ngul_IMR_sheet,conc_ngul_FragmentAnalyzer,conc_ngul_Nanodrop,RQN,FA_loading_failed
+57,Female_gametophyte,haploid,Sensitive,Control,none,Niebla,1,F_S_C,G. chilensis only,A1,94.7,94.7044,99.42,5.7,False
+58,Female_gametophyte,haploid,Sensitive,Control,none,Niebla,2,F_S_C,G. chilensis only,B1,34.2,34.214,83.37,7.4,False
+59,Female_gametophyte,haploid,Sensitive,Control,none,Corral,3,F_S_C,G. chilensis only,C1,14.7,14.7292,72.68,6.8,False
+60,Tetrasporophyte,diploid,Sensitive,Control,none,Niebla,1,T_S_C,G. chilensis only,D1,64.3,64.3457,95.9,7.4,False
+61,Tetrasporophyte,diploid,Sensitive,Control,none,Corral,2,T_S_C,G. chilensis only,E1,52.1,52.1485,84.24,7.2,False
+62,Tetrasporophyte,diploid,Sensitive,Control,none,Corral,3,T_S_C,G. chilensis only,F1,56.7,56.7605,70.21,6.6,False
+64,Male_gametophyte,haploid,Sensitive,Control,none,Niebla,2,M_S_C,G. chilensis only,G1,136.2,136.2379,51.41,4.8,False
+65,Male_gametophyte,haploid,Sensitive,Control,none,Niebla,3,M_S_C,G. chilensis only,H1,185.6,185.6926,46.24,4.7,False
+66,Female_gametophyte,haploid,Resistant,Control,none,Caleta Lenga,1,F_R_C,G. chilensis only,A2,50.4,50.4,29.61,5.8,False
+67,Female_gametophyte,haploid,Resistant,Control,none,Caleta Lenga,2,F_R_C,G. chilensis only,B2,93.6,93.6027,67.26,6.9,False
+68,Female_gametophyte,haploid,Resistant,Control,none,Caleta Lenga,3,F_R_C,G. chilensis only,C2,42.3,42.3632,33.86,5.6,False
+69,Tetrasporophyte,diploid,Resistant,Control,none,Caleta Lenga,1,T_R_C,G. chilensis only,D2,79.3,79.3758,91.72,7.0,False
+70,Tetrasporophyte,diploid,Resistant,Control,none,Caleta Lenga,2,T_R_C,G. chilensis only,E2,125.2,125.2662,62.21,6.6,False
+71,Tetrasporophyte,diploid,Resistant,Control,none,Caleta Lenga,3,T_R_C,G. chilensis only,F2,38.8,38.8315,29.73,6.8,False
+72,Male_gametophyte,haploid,Resistant,Control,none,Caleta Lenga,1,M_R_C,G. chilensis only,G2,,,30.87,,True
+73,Male_gametophyte,haploid,Resistant,Control,none,Caleta Lenga,2,M_R_C,G. chilensis only,H2,,,36.79,,True
+74,Male_gametophyte,haploid,Resistant,Control,none,Caleta Lenga,3,M_R_C,G. chilensis only,A3,49.7,49.7737,62.82,7.1,False
+76,Female_gametophyte,haploid,Sensitive,Infected,Acrochaetium humile,Niebla,1,F_S_I,G. chilensis + A. humile,B3,31.8,31.8264,46.87,3.0,False
+77,Female_gametophyte,haploid,Sensitive,Infected,Acrochaetium humile,Niebla,2,F_S_I,G. chilensis + A. humile,C3,48.1,48.0861,53.36,3.2,False
+78,Female_gametophyte,haploid,Sensitive,Infected,Acrochaetium humile,Corral,3,F_S_I,G. chilensis + A. humile,D3,47.2,47.2706,75.49,3.3,False
+79,Female_gametophyte,haploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,1,F_R_I,G. chilensis + A. humile,E3,29.1,29.0684,49.87,3.2,False
+80,Female_gametophyte,haploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,2,F_R_I,G. chilensis + A. humile,F3,36.7,36.7198,47.35,3.9,False
+81,Female_gametophyte,haploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,3,F_R_I,G. chilensis + A. humile,G3,54.1,54.1252,58.47,4.1,False
+82,Tetrasporophyte,diploid,Sensitive,Infected,Acrochaetium humile,Niebla,1,T_S_I,G. chilensis + A. humile,H3,25.9,25.9404,38.55,4.3,False
+83,Tetrasporophyte,diploid,Sensitive,Infected,Acrochaetium humile,Corral,2,T_S_I,G. chilensis + A. humile,A4,43.2,43.2897,45.85,3.4,False
+84,Tetrasporophyte,diploid,Sensitive,Infected,Acrochaetium humile,Corral,3,T_S_I,G. chilensis + A. humile,B4,44.6,44.6241,31.46,3.4,False
+85,Tetrasporophyte,diploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,1,T_R_I,G. chilensis + A. humile,C4,35.1,35.0397,28.49,5.8,False
+86,Tetrasporophyte,diploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,2,T_R_I,G. chilensis + A. humile,D4,35.6,35.6626,28.08,6.6,False
+87,Tetrasporophyte,diploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,3,T_R_I,G. chilensis + A. humile,E4,3.6,3.6597,39.44,10.0,False
+103,Male_gametophyte,haploid,Sensitive,Infected,Acrochaetium humile,Niebla,1,M_S_I,G. chilensis + A. humile,F4,13.1,13.0968,67.98,8.2,False
+104,Male_gametophyte,haploid,Sensitive,Infected,Acrochaetium humile,Niebla,2,M_S_I,G. chilensis + A. humile,G4,94.7,94.6848,89.34,9.1,False
+105,Male_gametophyte,haploid,Sensitive,Infected,Acrochaetium humile,Niebla,3,M_S_I,G. chilensis + A. humile,H4,38.4,38.3635,79.59,4.1,False
+106,Male_gametophyte,haploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,1,M_R_I,G. chilensis + A. humile,A5,65.4,65.3945,65.81,7.2,False
+107,Male_gametophyte,haploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,2,M_R_I,G. chilensis + A. humile,B5,60.3,60.6336,122.32,9.3,False
+108,Male_gametophyte,haploid,Resistant,Infected,Acrochaetium humile,Caleta Lenga,3,M_R_I,G. chilensis + A. humile,C5,122.0,122.0125,120.67,9.5,False

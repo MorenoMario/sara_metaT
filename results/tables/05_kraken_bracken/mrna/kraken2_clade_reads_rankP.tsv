@@ -1,0 +1,168 @@
+taxid	name	lineage	Usand103	Usand104	Usand105	Usand106	Usand107	Usand108	Usand57	Usand58	Usand59	Usand60	Usand61	Usand62	Usand64	Usand65	Usand66	Usand67	Usand68	Usand69	Usand70	Usand71	Usand72	Usand73	Usand74	Usand76	Usand77	Usand78	Usand79	Usand80	Usand81	Usand82	Usand83	Usand84	Usand85	Usand86	Usand87
+976	Bacteroidota	root;cellular organisms;Bacteria;FCB group;Bacteroidota/Chlorobiota group;Bacteroidota	120347	43609	77989	70404	51626	52011	11866	35037	30371	27541	89766	38889	64201	55321	44934	57260	81309	20208	22341	46928	27961	41359	6198	68960	115765	21338	37139	872443	43730	99358	117970	97856	96967	68383	49472
+1090	Chlorobiota	root;cellular organisms;Bacteria;FCB group;Bacteroidota/Chlorobiota group;Chlorobiota	4	0	2	1	1	1	4	3	1	16	1	2	3	0	3	1	6	4	1	0	3	0	0	0	3	0	0	1	1	1	3	0	3	1	1
+1117	Cyanobacteriota	root;cellular organisms;Bacteria;Terrabacteria group;Cyanobacteriota/Melainabacteria group;Cyanobacteriota	168	109	77	167	415	275	138	266	103	488	260	257	183	101	138	105	138	68	209	341	190	57	54	165	97	124	188	165	111	1109	376	152	136	1674	191
+1224	Pseudomonadota	root;cellular organisms;Bacteria;Pseudomonadota	297977	147853	474019	80209	156180	302851	2383133	1596239	1277677	1233261	1433566	1497279	965928	1064598	1392502	884982	6361633	1079942	3338619	1034317	1687674	741012	1618507	533693	374684	419170	839075	818902	650167	424086	404617	409699	88966	498604	833015
+1239	Bacillota	root;cellular organisms;Bacteria;Terrabacteria group;Bacillota	2415	2190	2482	3935	3175	2697	2225	2307	10434	61088	9985	2947	3267	2439	10501	6143	5899	4043	4685	3738	5166	3126	4979	3263	2510	2145	5866	2675	3529	2642	7002	14823	4689	7865	4754
+1297	Deinococcota	root;cellular organisms;Bacteria;Terrabacteria group;Deinococcota	12	13	8	37	15	34	11	13	186	166	30	19	25	44	26	6	18	19	167	25471	79	16	9	17	24	4	17	14	13	7	122	14	47	28	378
+2763	Rhodophyta	root;cellular organisms;Eukaryota;Rhodophyta	1573753	1758317	810190	2769684	2585059	1962794	2313888	2673320	2239557	1327626	1804899	2086427	1199913	1007634	1478465	1765247	1284258	2330751	1867132	1818213	1656318	1008136	1556894	1983108	1840340	3114957	3002140	2090928	2317193	1429336	2317657	1739647	2527776	2743507	2484126
+2830	Haptophyta	root;cellular organisms;Eukaryota;Haptista;Haptophyta	6	6	0	5	7	7	6	1	3	16	3	5	3	4	2	5	0	9	1	1	6	0	3	10	10	6	5	4	6	4	9	3	9	14	5
+2836	Bacillariophyta	root;cellular organisms;Eukaryota;Sar;Stramenopiles;Ochrophyta;Bacillariophyta	56	6	8	28	10	10	52	26	16	32	6	8	5	14	193	42	1144	5	7	7	1	61	14	470	1742	166	4839	7524	3065	25949	16490	20	21653	71134	11543
+3041	Chlorophyta	root;cellular organisms;Eukaryota;Viridiplantae;Chlorophyta	109	27	45	94	92	79	646	664	101	324	2333	755	314	405	545	297	902	48	525	137	45	40	86	137	450	226	145	447	321	55	431	844	172	180	244
+4761	Chytridiomycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Fungi incertae sedis;Chytridiomycota	2	0	5	4	5	4	1	2	1	50	5	0	7	2	6	2	17	3	10	1	20	0	0	13	0	1	1	1	1	6	11	7	15	10	10
+4762	Oomycota	root;cellular organisms;Eukaryota;Sar;Stramenopiles;Oomycota	17	8	15	17	50	52	148	34	10	88	25	20	41	107	19	26	21	10	18	3	10	7	18	39	58	9	29	56	16	15	59	56	71	40	101
+4890	Ascomycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Dikarya;Ascomycota	1182	561	636	1751	1306	1238	973	1134	792	3229	717	1219	1969	914	986	663	818	1243	1461	1291	2518	504	497	1257	935	599	875	1014	972	595	2839	1659	989	1694	1626
+5204	Basidiomycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Dikarya;Basidiomycota	134	60	96	167	156	203	190	193	216	934	157	146	276	196	238	126	108	115	1081	104	595	199	92	187	181	91	189	137	136	147	713	258	1766	449	358
+5719	Parabasalia	root;cellular organisms;Eukaryota;Metamonada;Parabasalia	1	0	2	0	1	3	2	1	0	28	2	0	2	1	0	0	0	0	4	0	0	1	0	0	0	0	0	0	1	0	5	1	1	10	1
+5752	Heterolobosea	root;cellular organisms;Eukaryota;Discoba;Heterolobosea	17	3	3	15	8	6	27	14	4	370	20	32	15	3	31	9	37	13	62	13	23	6	18	16	4	6	22	10	5	9	60	18	181	25	7
+5794	Apicomplexa	root;cellular organisms;Eukaryota;Sar;Alveolata;Apicomplexa	27	8	26	27	49	75	33	45	6	1172	32	21	66	26	22	20	20	18	31	7	46	7	11	32	14	10	10	29	10	20	69	26	17	39	37
+5878	Ciliophora	root;cellular organisms;Eukaryota;Sar;Alveolata;Ciliophora	8342	701	1615	68	177	728	8	2	10	163	5	9	11	5	5	0	4	2	9	8	14	0	1	1	5	1	0	11	0	3	18	9	5	6	4
+6029	Microsporidia	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Fungi incertae sedis;Microsporidia	3	0	0	2	2	3	2	0	0	25	0	1	0	0	3	0	0	0	5	1	0	1	0	4	0	0	0	1	0	0	1	5	3	0	6
+6040	Porifera	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Porifera	17	5	3	16	14	15	21	17	14	96	6	3	33	10	14	8	10	7	14	2	10	6	6	12	9	8	10	11	5	6	40	9	7	15	16
+6073	Cnidaria	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Cnidaria	67	14	16	82	120	102	145	37	6	747	99	31	95	42	55	66	43	29	49	20	59	20	34	38	20	18	27	51	41	18	115	66	39	63	49
+6157	Platyhelminthes	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Platyhelminthes	56	21	24	55	42	71	28	42	25	565	25	33	86	45	30	25	31	31	61	24	64	10	11	34	29	17	31	43	33	19	116	41	55	71	135
+6217	Nemertea	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Nemertea	5	5	1	7	6	12	5	12	4	29	5	6	6	0	1	0	2	5	7	4	13	3	1	2	1	5	1	10	4	0	10	2	3	3	7
+6231	Nematoda	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Ecdysozoa;Nematoda	25	12	22	22	15	26	29	11	7	250	18	14	21	12	14	12	9	12	17	6	17	1	7	12	8	9	12	17	14	7	61	19	16	18	13
+6340	Annelida	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Annelida	5	13	12	4	0	4	4	1	3	37	1	1	6	0	3	0	10	2	7	2	10	1	1	3	5	3	2	7	3	1	25	17	9	7	4
+6447	Mollusca	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Mollusca	106	46	64	99	166	219	301	275	51	1215	81	110	178	86	87	59	58	35	103	29	169	8	22	76	61	52	68	56	53	18	233	88	52	81	123
+6656	Arthropoda	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Ecdysozoa;Panarthropoda;Arthropoda	2001	1287	1318	2819	2909	3604	13035	14343	3877	22349	3336	2354	4619	2904	12750	6544	11509	5177	6207	5142	4346	22151	4858	1509	1286	992	1368	2248	1548	1011	4509	6050	1877	2355	3291
+7568	Brachiopoda	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Brachiopoda	3	0	2	2	3	1	1	2	0	32	1	1	5	0	3	0	1	0	3	1	1	0	0	2	0	0	0	1	2	0	4	0	1	0	0
+7586	Echinodermata	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Deuterostomia;Echinodermata	12	6	6	18	18	21	4	8	6	218	5	5	27	23	7	12	11	10	29	7	37	4	8	7	2	7	10	7	9	5	36	6	3	10	13
+7711	Chordata	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Deuterostomia;Chordata	5565	2517	3015	12932	8870	13632	8103	5358	6198	431989	54453	7860	30548	6137	10494	6540	4019	3502	72519	5473	8573	6913	4583	5750	6877	2235	63825	6854	5599	3549	38164	8440	239577	16082	9327
+10190	Rotifera	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Gnathifera;Rotifera	4	1	1	0	28	11	1	0	2	6	0	4	6	13	0	3	0	0	0	0	0	2	0	2	1	0	1	2	0	0	0	30	2	7	0
+10197	Ctenophora	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Ctenophora	0	1	0	0	0	2	7	0	0	7	0	0	1	1	2	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	2	1	0	0
+10205	Bryozoa	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Bryozoa	0	0	0	0	0	0	112	2	0	0	25	0	0	2	13	26	0	0	0	0	0	0	3	0	1	0	0	0	0	2	4	1	0	0	2
+10219	Hemichordata	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Deuterostomia;Hemichordata	3	0	0	3	4	6	0	2	2	27	1	1	2	3	2	3	0	0	2	0	3	0	0	0	0	1	0	0	0	0	4	0	3	2	3
+10226	Placozoa	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Placozoa	0	0	3	5	6	5	2	4	0	8	2	1	2	1	3	2	3	5	5	2	12	4	0	5	6	1	1	1	2	0	4	2	3	3	2
+10232	Acanthocephala	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Acanthocephala	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+27563	Onychophora	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Ecdysozoa;Panarthropoda;Onychophora	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+28889	Thermoproteota	root;cellular organisms;Archaea;TACK group;Thermoproteota	0	0	1	4	5	2	2	6	0	75	3	1	3	1	3	0	6	0	4	2	0	1	1	1	0	0	1	1	3	0	15	2	2	5	2
+28890	Euryarchaeota	root;cellular organisms;Archaea;Euryarchaeota	88	97	50	124	101	84	54	74	710	337	72	133	151	86	93	62	111	89	98	114	154	48	54	101	64	48	88	87	97	53	181	79	53	118	118
+29178	Foraminifera	root;cellular organisms;Eukaryota;Sar;Rhizaria;Retaria;Foraminifera	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+29547	Campylobacterota	root;cellular organisms;Bacteria;Campylobacterota	37	25	32	47	41	66	27	40	22	893	25	27	78	53	38	32	45	33	61	43	56	16	20	2665	102	159	25	36	64	40	100	43	26	44	19
+32066	Fusobacteriota	root;cellular organisms;Bacteria;Fusobacteriota	7	0	4	10	9	11	5	6	10	3304	27	9	26	10	11	9	1	2	19	2	9	6	2	8	47	3	9	7	4	6	138	10	23	8	9
+33310	Nematomorpha	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Ecdysozoa;Nematomorpha	1	0	0	1	0	0	1	0	0	18	0	0	0	0	1	0	0	0	2	0	1	0	0	0	0	0	0	1	1	0	3	0	0	0	0
+33313	Gastrotricha	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Gastrotricha	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+33467	Priapulida	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Ecdysozoa;Scalidophora;Priapulida	4	1	1	0	2	5	3	5	0	9	0	1	2	0	0	0	2	0	1	1	1	0	0	3	1	0	2	3	1	1	7	2	1	0	0
+33682	Euglenozoa	root;cellular organisms;Eukaryota;Discoba;Euglenozoa	14	7	7	24	20	16	20	33	14	124	801	19215	56	40	10	27	18	14	27	5	11	2	5	24	21	6	13	13	11	11	50	2530	19	18	48
+35493	Streptophyta	root;cellular organisms;Eukaryota;Viridiplantae;Streptophyta	979	574	738	2347	2617	3379	1851	1533	1170	2248500	1507	1163	214925	934	1409	1702	982	867	1471	644	1591	517	1015	960	706	578	1104	1494	1082	519	3693	3420	3151	2686	1512
+40117	Nitrospirota	root;cellular organisms;Bacteria;Nitrospirota	4	24	3	5	2	6	2	4	3	31	1	9	17	31	4	3	3	3	2	6	13	2	1	1	4	1	0	4	2	0	7	5	1	5	11
+42241	Tardigrada	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Ecdysozoa;Panarthropoda;Tardigrada	7	1	3	1	2	5	2	2	2	4	1	0	3	8	1	0	2	4	0	0	4	0	0	1	1	0	2	0	0	0	2	0	0	3	1
+57723	Acidobacteriota	root;cellular organisms;Bacteria;Acidobacteriota	19	11	7	16	9	24	7	24	28	96	19	7	38	19	11	16	14	7	11	9	27	11	9	16	5	3	7	14	11	14	43	10	9	19	24
+62680	Candidatus Neomarinimicrobiota	root;cellular organisms;Bacteria;FCB group;Candidatus Neomarinimicrobiota	0	0	0	0	0	0	2	0	1	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0
+65842	Fibrobacterota	root;cellular organisms;Bacteria;FCB group;Fibrobacterota	0	0	0	1	1	0	0	0	0	4	0	0	0	0	0	0	1	0	0	3	2	0	0	1	0	0	1	0	0	0	0	1	1	0	0
+67810	Candidatus Bipolaricaulota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Bipolaricaulota	0	0	0	0	0	0	0	0	3	2	0	0	1	0	0	0	1	0	2	0	0	0	0	0	0	0	3	2	0	0	0	0	0	0	0
+67812	Candidatus Omnitrophota	root;cellular organisms;Bacteria;PVC group;Candidatus Omnitrophota	0	0	0	0	0	0	0	0	0	2	0	1	0	1	0	0	1	0	2	0	1	0	0	0	1	1	0	0	0	0	2	1	0	0	0
+67814	Caldisericota	root;cellular organisms;Bacteria;Caldisericota/Cryosericota group;Caldisericota	0	0	0	0	0	0	0	0	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+67817	Candidatus Aminicenantota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Aminicenantota	0	0	3	0	0	1	0	2	0	2	0	0	3	1	0	3	0	0	0	0	3	0	0	0	0	0	1	0	0	0	1	0	0	2	0
+67818	Atribacterota	root;cellular organisms;Bacteria;Atribacterota	0	0	0	1	0	1	0	1	8	3	0	0	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	1	0	0	0	0	0	2
+67819	Armatimonadota	root;cellular organisms;Bacteria;Terrabacteria group;Armatimonadota	0	1	3	0	2	6	0	1	39	11	1	1	5	2	1	1	2	3	0	1	5	0	1	0	1	0	0	0	0	0	2	2	1	3	1
+67820	Candidatus Microgenomates	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Microgenomates group;Candidatus Microgenomates	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+68297	Dictyoglomota	root;cellular organisms;Bacteria;Dictyoglomota	0	0	0	1	0	0	0	0	0	9	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	2
+74015	Candidatus Latescibacterota	root;cellular organisms;Bacteria;FCB group;Candidatus Latescibacterota	3	0	1	0	2	1	0	2	1	3	0	0	5	17	4	1	2	1	3	3	3	0	0	1	0	0	3	0	0	0	1	2	1	1	5
+74152	Elusimicrobiota	root;cellular organisms;Bacteria;Elusimicrobiota	0	0	0	0	0	0	0	0	0	7	0	0	1	0	1	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	3	0	0	1	1
+74201	Verrucomicrobiota	root;cellular organisms;Bacteria;PVC group;Verrucomicrobiota	41	19	26	142	59	92	394	48	192	58	23	309	1297	2291	7	76	14	205	248	61	143	25	55	896	540	116	2	247	5	62	866	224	112	287	163
+95818	Candidatus Saccharibacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Saccharibacteria	2	7	0	2	0	3	5	3	11	129	7	3	3	1	4	0	1	0	11	1	2	1	1	4	0	1	3	1	0	1	65	6	4	0	1
+120557	Phoronida	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Protostomia;Spiralia;Lophotrochozoa;Phoronida	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+134625	Kiritimatiellota	root;cellular organisms;Bacteria;PVC group;Kiritimatiellota	0	0	0	0	0	0	1	1	0	2	0	3	1	3	0	0	4	3	1	0	1	0	0	0	0	0	0	1	0	0	2	0	0	0	0
+136419	Cercozoa	root;cellular organisms;Eukaryota;Sar;Rhizaria;Cercozoa	0	0	2	0	0	0	0	0	1	5	0	0	3	10	0	0	0	0	6	0	0	0	396	5	0	1	0	1	1	0	1	4	1	0	0
+142182	Gemmatimonadota	root;cellular organisms;Bacteria;FCB group;Gemmatimonadota	3	3	1	2	2	5	2	2	5	13	9	1	16	11	1	2	3	2	9	3	5	5	4	2	2	2	1	2	3	0	15	4	2	6	10
+142187	Candidatus Hydrogenedentota	root;cellular organisms;Bacteria;FCB group;Candidatus Hydrogenedentota	1	0	0	0	0	1	0	0	1	6	3	0	4	17	0	0	0	1	1	0	0	0	0	0	1	0	0	0	1	0	0	3	0	0	0
+192989	Nanoarchaeota	root;cellular organisms;Archaea;DPANN group;Nanoarchaeota	0	0	0	1	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+200295	Candidatus Sumerlaeota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Sumerlaeota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+200783	Aquificota	root;cellular organisms;Bacteria;Aquificota	1	0	3	2	2	2	0	1	2	27	2	0	0	1	0	0	0	0	3	1	6	0	1	5	0	0	2	0	0	0	0	0	1	0	0
+200795	Chloroflexota	root;cellular organisms;Bacteria;Terrabacteria group;Chloroflexota	36	16	5	41	31	48	32	43	53	117	19	19	38	27	34	32	34	54	49	20	50	9	22	20	15	10	46	24	12	7	54	21	17	43	41
+200918	Thermotogota	root;cellular organisms;Bacteria;Thermotogota	5	1	3	3	7	4	0	1	35	46	1	3	2	1	3	0	4	3	1	0	4	0	1	1	1	0	0	0	1	1	2	2	1	1	4
+200930	Deferribacterota	root;cellular organisms;Bacteria;Deferribacterota	0	0	2	0	0	0	0	0	0	11	0	0	1	0	0	0	2	0	0	0	4	1	0	0	2	0	0	0	0	0	0	2	0	0	1
+200938	Chrysiogenota	root;cellular organisms;Bacteria;Chrysiogenota	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+200940	Thermodesulfobacteriota	root;cellular organisms;Bacteria;Thermodesulfobacteriota	62	14	31	54	25	53	47	73	85	296	30	38	128	81	54	40	75	47	68	22	83	11	19	60	34	12	28	47	36	46	86	49	25	56	69
+201174	Actinomycetota	root;cellular organisms;Bacteria;Terrabacteria group;Actinomycetota	4146	9900	2862	4104	3055	41616	5101	4501	15777	100519	9579	5551	6328	4034	6633	6075	2579	4344	19766	20161	5409	4922	2636	6245	6399	3746	5858	4398	4161	3329	19850	8879	34620	30557	6323
+203682	Planctomycetota	root;cellular organisms;Bacteria;PVC group;Planctomycetota	1366	158	16219	242	69	165	63	1039	734	218	426	371	109	58	3299	6110	6775	180	500	395	352	32	481	828	7238	318	813	5893	3448	571	737	7162	1760	3698	889
+203691	Spirochaetota	root;cellular organisms;Bacteria;Spirochaetota	37	11	7	28	32	21	20	53	16	503	15	25	55	21	21	22	16	22	38	9	56	8	7	18	9	4	16	10	9	16	120	23	9	33	19
+204428	Chlamydiota	root;cellular organisms;Bacteria;PVC group;Chlamydiota	1	0	14	2	2	4	1	1	0	22	1	4	18	72	2	1	2	1	0	5	4	1	2	2	2	2	4	0	0	1	5	6	2	0	4
+207245	Fornicata	root;cellular organisms;Eukaryota;Metamonada;Fornicata	0	0	1	0	1	0	0	0	1	0	0	0	9	23	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0
+221216	Candidatus Parcubacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Parcubacteria	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	3	0	1	0	0	1	0	1	0	0	0	0	0
+221235	Candidatus Absconditabacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Absconditabacteria	0	4	0	0	1	0	0	0	1	6	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	0
+256845	Lentisphaerota	root;cellular organisms;Bacteria;PVC group;Lentisphaerota	1	0	1	1	2	4	2	3	1	18	0	4	5	1	4	3	2	3	3	0	1	0	17	4	3	1	0	5	3	3	6	0	0	2	4
+265317	Candidatus Poribacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Poribacteria	2	0	5	2	3	6	2	4	0	32	0	0	3	3	4	2	2	2	4	2	2	0	2	5	0	0	2	0	4	3	6	2	0	5	2
+363464	Candidatus Gracilibacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Candidatus Gracilibacteria	2	0	0	0	0	2	1	0	0	18	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	1	5	0	1	0	0
+451459	Blastocladiomycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Fungi incertae sedis;Blastocladiomycota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+456828	Candidatus Cloacimonadota	root;cellular organisms;Bacteria;FCB group;Candidatus Cloacimonadota	4	0	2	0	1	1	1	0	3	42	2	3	8	13	3	0	2	1	2	2	6	0	0	3	0	0	1	1	1	17	3	5	1	1	2
+508458	Synergistota	root;cellular organisms;Bacteria;Synergistota	1	0	1	0	1	1	0	0	1	17	0	0	0	0	1	2	0	0	2	0	2	0	0	2	1	0	4	0	0	0	6	2	0	0	1
+544448	Mycoplasmatota	root;cellular organisms;Bacteria;Terrabacteria group;Mycoplasmatota	16	3	3	11	15	19	2	9	14	410	16	12	29	14	10	2	10	7	15	7	16	1	1	7	0	2	0	2	7	10	30	16	3	10	4
+555280	Discosea	root;cellular organisms;Eukaryota;Amoebozoa;Discosea	24999	2790	11899	13	46	866	1	19897	1	4	9	2	2	2	3	1	2	1	3	2	3	7	0	7	1254	8	12	4343	700	2	13	1201	1250	346	217
+555369	Tubulinea	root;cellular organisms;Eukaryota;Amoebozoa;Tubulinea	14	162	214	0	2	0	0	0	38	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	136	7	6	69	18	72	411	153	51	32	1
+640293	Candidatus Methylomirabilota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Methylomirabilota	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+651137	Nitrososphaerota	root;cellular organisms;Archaea;TACK group;Nitrososphaerota	4	4	3	11	13	13	0	4	3	42	5	10	54	12	8	1	28	19	27	6	27	3	2	16	10	6	8	16	7	4	16	5	4	12	11
+743724	Candidatus Aenigmatarchaeota	root;cellular organisms;Archaea;DPANN group;Candidatus Aenigmatarchaeota	10	4	2	34	10	3	5	9	5	5	2	18	10	4	6	4	3	9	11	11	25	5	3	15	3	4	3	3	6	0	21	14	1	9	9
+743725	Candidatus Diapherotrites	root;cellular organisms;Archaea;DPANN group;Candidatus Diapherotrites	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+928852	Candidatus Bathyarchaeota	root;cellular organisms;Archaea;TACK group;Candidatus Bathyarchaeota	1	0	0	3	2	2	0	1	0	5	0	1	3	0	1	0	2	1	3	0	4	0	0	2	0	0	0	1	0	0	1	0	1	4	1
+1031332	Cryptomycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Fungi incertae sedis;Cryptomycota	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1052815	Candidatus Aerophobetes	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Aerophobetes	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+1134404	Ignavibacteriota	root;cellular organisms;Bacteria;FCB group;Bacteroidota/Chlorobiota group;Ignavibacteriota	4	0	3	2	7	7	3	2	1	57	1	3	8	2	3	0	4	2	3	4	8	0	2	0	1	0	1	7	0	1	6	10	2	2	1
+1154676	Vulcanimicrobiota	root;cellular organisms;Bacteria;Terrabacteria group;Vulcanimicrobiota	0	1	0	0	0	3	0	0	0	8	0	2	3	3	0	0	0	2	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	2	3
+1293497	Nitrospinota	root;cellular organisms;Bacteria;Nitrospinota/Tectimicrobiota group;Nitrospinota	0	0	0	1	1	0	1	0	1	4	0	2	1	3	0	0	0	0	0	0	0	0	0	2	0	1	0	0	0	0	1	0	0	0	1
+1312402	Xenacoelomorpha	root;cellular organisms;Eukaryota;Opisthokonta;Metazoa;Eumetazoa;Bilateria;Xenacoelomorpha	4	0	3	0	1	1	0	1	0	16	1	0	1	0	2	0	0	0	1	0	0	0	0	3	0	0	0	0	0	0	2	2	1	0	0
+1379697	Candidatus Zixiibacteriota	root;cellular organisms;Bacteria;FCB group;Candidatus Zixiibacteriota	3	0	0	0	1	0	0	2	1	1	0	0	2	0	1	0	0	0	1	0	5	0	1	0	0	0	0	2	2	0	3	0	0	0	3
+1383058	Candidatus Fervidibacterota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Fervidibacterota	0	1	0	0	0	3	7	2	0	1	2	0	0	0	2	0	3	0	1	0	2	0	0	0	0	0	1	2	1	0	1	0	0	0	0
+1618330	Candidatus Berkelbacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Berkelbacteria	9	1	1	0	5	2	1	38	0	3	6	0	0	1	9	1	0	0	1	1	10	0	0	2	2	10	2	2	4	0	19	0	0	0	5
+1619053	Candidatus Peregrinibacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Peregrinibacteria	0	0	0	0	1	0	0	2	0	2	0	1	2	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0
+1655434	Candidatus Lokiarchaeota	root;cellular organisms;Archaea;Asgard group;Candidatus Lokiarchaeota	0	0	0	0	0	3	0	0	0	27	0	0	1	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	2	0	0	0	1
+1703755	candidate division WOR-3	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;candidate division WOR-3	0	0	0	0	0	0	2	2	1	3	0	1	0	3	0	0	3	0	0	1	0	0	0	0	7	0	0	1	0	0	0	0	0	2	2
+1706441	Candidatus Thorarchaeota	root;cellular organisms;Archaea;Asgard group;Candidatus Thorarchaeota	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1752717	Candidatus Curtissbacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Microgenomates group;Candidatus Curtissbacteria	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1752719	Candidatus Levyibacteriota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Microgenomates group;Candidatus Levyibacteriota	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1752722	Candidatus Woesebacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Microgenomates group;Candidatus Woesebacteria	0	0	0	0	0	0	0	0	0	4	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	3
+1752723	Candidatus Roizmanbacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Microgenomates group;Candidatus Roizmanbacteria	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	2
+1752724	Candidatus Paceibacterota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Microgenomates group;Candidatus Paceibacterota	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1752727	Candidatus Campbellbacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Campbellbacteria	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1752728	Candidatus Falkowbacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Falkowbacteria	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0
+1752729	Candidatus Nomurabacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Nomurabacteria	2	0	0	1	0	0	0	0	1	5	2	4	1	3	6	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0
+1752734	Candidatus Kaiserbacteria	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Kaiserbacteria	0	0	0	0	0	0	1	5	0	1	1	0	1	0	8	3	0	1	0	2	2	0	1	0	0	0	0	0	1	0	0	0	0	0	0
+1752737	Candidatus Moraniibacteriota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Moraniibacteriota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+1798710	Candidatus Melainabacteria	root;cellular organisms;Bacteria;Terrabacteria group;Cyanobacteriota/Melainabacteria group;Candidatus Melainabacteria	1	0	1	3	1	1	2	2	1	19	5	1	2	3	4	2	3	0	2	2	1	1	0	3	7	2	3	1	1	2	14	1	1	6	2
+1801616	Candidatus Woesearchaeota	root;cellular organisms;Archaea;DPANN group;Candidatus Woesearchaeota	0	1	1	0	0	0	0	0	0	1	0	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+1801631	Candidatus Micrarchaeota	root;cellular organisms;Archaea;DPANN group;Candidatus Micrarchaeota	0	0	0	0	0	0	0	0	0	1	0	0	0	3	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1802339	Candidatus Tectimicrobiota	root;cellular organisms;Bacteria;Nitrospinota/Tectimicrobiota group;Candidatus Tectimicrobiota	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+1817797	Candidatus Coatesiibacteriota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Coatesiibacteriota	0	0	0	0	0	0	0	1	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+1817798	Candidatus Delongiibacteriota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Delongiibacteriota	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+1817801	Candidatus Eiseniibacteriota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Eiseniibacteriota	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+1817911	Candidatus Nealsoniibacteriota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Patescibacteria group;Parcubacteria group;Candidatus Nealsoniibacteriota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1853220	Rhodothermota	root;cellular organisms;Bacteria;FCB group;Bacteroidota/Chlorobiota group;Rhodothermota	3	1	3	1	3	4	2	1	5	4	1	5	8	3	2	2	2	1	3	2	4	1	1	3	2	2	5	1	1	1	7	1	1	3	4
+1913637	Mucoromycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Fungi incertae sedis;Mucoromycota	27	14	18	11	22	36	19	14	14	138	18	22	22	18	12	21	7	19	13	11	19	6	10	12	4	9	18	10	13	11	36	19	15	31	36
+1913638	Zoopagomycota	root;cellular organisms;Eukaryota;Opisthokonta;Fungi;Fungi incertae sedis;Zoopagomycota	7	3	8	13	7	13	1	6	0	8	0	2	1	2	4	1	1	2	3	0	0	0	0	5	4	2	1	5	1	5	8	5	2	7	15
+1915410	Candidatus Methanomethylicota	root;cellular organisms;Archaea;TACK group;Candidatus Methanomethylicota	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1930617	Calditrichota	root;cellular organisms;Bacteria;Calditrichota	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+1936271	Candidatus Odinarchaeota	root;cellular organisms;Archaea;Asgard group;Candidatus Odinarchaeota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+1936272	Candidatus Heimdallarchaeota	root;cellular organisms;Archaea;Asgard group;Candidatus Heimdallarchaeota	0	0	0	0	2	1	0	0	1	8	1	2	1	0	1	0	0	1	0	0	1	0	0	0	1	0	0	1	0	0	4	1	0	1	3
+1936987	Balneolota	root;cellular organisms;Bacteria;FCB group;Bacteroidota/Chlorobiota group;Balneolota	1	0	4	7	3	4	59	16	160	6	3	0	2	2	56	79	139	3	6	5	8	0	0	7	47	2	6	45	36	0	5	2	1	13	0
+2093364	Candidatus Auribacterota	root;cellular organisms;Bacteria;PVC group;Candidatus Auribacterota	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2109258	Abditibacteriota	root;cellular organisms;Bacteria;Terrabacteria group;Abditibacteriota	0	0	0	0	0	0	0	0	0	27	0	0	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	1	0	0	1	0	0	0	0
+2138240	Coprothermobacterota	root;cellular organisms;Bacteria;Coprothermobacterota	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+2283796	Candidatus Thermoplasmatota	root;cellular organisms;Archaea;Candidatus Thermoplasmatota	1	0	5	2	2	0	1	0	0	45	1	4	2	3	1	2	3	0	3	3	6	0	0	1	1	3	5	2	3	4	6	5	1	0	5
+2497438	Perkinsozoa	root;cellular organisms;Eukaryota;Sar;Alveolata;Perkinsozoa	0	0	0	0	2	0	4	1	0	6	0	0	0	0	0	0	0	0	2	1	0	0	0	1	2	0	4	0	0	1	1	1	0	1	3
+2497569	Negarnaviricota	root;Viruses;Riboviria;Orthornavirae;Negarnaviricota	43	3	4	22	14	3	9	9	7	39	2	59	30	5	6	4	2	10	18	28	68	6	11	16	2	3	14	9	9	2	41	28	2	18	15
+2528254	Candidatus Binatota	root;cellular organisms;Bacteria;Bacteria incertae sedis;Bacteria candidate phyla;Candidatus Binatota	1	0	3	0	0	1	0	2	2	11	0	0	5	2	2	2	5	0	2	4	5	0	1	0	0	0	2	1	2	1	1	2	0	1	7
+2604748	Endomyxa	root;cellular organisms;Eukaryota;Sar;Rhizaria;Endomyxa	4	0	1	0	0	0	0	2	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	0	0	1	0	0	0	10	0	0	0
+2605435	Evosea	root;cellular organisms;Eukaryota;Amoebozoa;Evosea	1578	3932	17757	21	49	993	12	15	5	121	4	5	12	34	9	13	14	8	13	8	9	15	8	30	525	34	7	7034	1327	3568	4319	157	7344	70	212
+2698788	Candidatus Krumholzibacteriota	root;cellular organisms;Bacteria;Candidatus Krumholzibacteriota	0	2	0	0	0	0	0	0	3	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2731361	Peploviricota	root;Viruses;Duplodnaviria;Heunggongvirae;Peploviricota	0	1	0	4	5	0	0	0	1	25	1	0	3	0	2	0	1	0	0	0	4	1	2	2	0	0	3	0	1	0	7	2	13	1	2
+2731618	Uroviricota	root;Viruses;Duplodnaviria;Heunggongvirae;Uroviricota	162	84	78	246	158	176	110	195	288	2707	1620	228	245	249	380	134	694	198	484	410	510	135	120	348	1420	137	776	695	295	117	529	175	326	784	316
+2732007	Nucleocytoviricota	root;Viruses;Varidnaviria;Bamfordvirae;Nucleocytoviricota	7	6	17	3	7	8	37	14	4	176	11	11	12	9	33	10	5	16	19	5	13	0	1	15	36	12	16	73	9	19	92	5	40	42	49
+2732008	Preplasmiviricota	root;Viruses;Varidnaviria;Bamfordvirae;Preplasmiviricota	1	0	0	0	0	0	0	0	0	21	0	0	1	0	0	0	2	0	0	0	0	0	0	5	33	4	2	18	5	0	3	0	1	9	2
+2732405	Duplornaviricota	root;Viruses;Riboviria;Orthornavirae;Duplornaviricota	1	0	0	0	1	1	0	0	0	5	1	0	0	0	0	0	0	0	0	0	2	0	2	0	0	0	0	0	0	0	1	0	0	0	1
+2732406	Kitrinoviricota	root;Viruses;Riboviria;Orthornavirae;Kitrinoviricota	3	1	1	9	5	7	0	2	1	27	1	3	2	5	5	4	3	5	6	1	3	1	0	0	0	3	5	4	5	0	11	4	2	3	3
+2732407	Lenarviricota	root;Viruses;Riboviria;Orthornavirae;Lenarviricota	0	0	0	2	2	2	1	0	0	1	1	5	0	0	0	0	0	0	0	1	3	0	1	1	0	3	1	3	5	8	39	2	12	83	11
+2732408	Pisuviricota	root;Viruses;Riboviria;Orthornavirae;Pisuviricota	30	10	6	57	24	17	13	19	6	58	5	56	28	11	19	9	14	17	21	44	72	5	15	43	11	9	17	19	10	6	51	28	5	14	21
+2732409	Artverviricota	root;Viruses;Riboviria;Pararnavirae;Artverviricota	1	3	0	3	0	1	4	2	0	62	3	4	8	3	3	4	0	1	2	1	2	0	0	0	0	1	0	4	0	4	11	1	2	2	0
+2732410	Hofneiviricota	root;Viruses;Monodnaviria;Loebvirae;Hofneiviricota	1	0	0	0	0	0	0	0	0	21	0	0	1	0	1	1	0	0	0	0	0	0	0	0	1	0	9	8	0	0	4	2	0	0	1
+2732412	Phixviricota	root;Viruses;Monodnaviria;Sangervirae;Phixviricota	2	0	0	1	2	2	1	1	3	9	0	0	1	2	2	0	4	0	1	0	1	0	0	3	5	0	1	4	0	0	0	0	0	0	4
+2732415	Cossaviricota	root;Viruses;Monodnaviria;Shotokuvirae;Cossaviricota	0	0	0	1	0	2	0	1	0	5	0	0	1	0	1	2	0	0	3	0	0	0	0	0	1	1	0	0	0	0	1	1	0	1	0
+2732416	Cressdnaviricota	root;Viruses;Monodnaviria;Shotokuvirae;Cressdnaviricota	1	0	0	0	0	0	0	1	0	11	0	0	1	1	1	0	5	0	2	0	4	0	0	0	5	0	0	1	2	0	1	0	0	3	0
+2806169	Prasinodermophyta	root;cellular organisms;Eukaryota;Viridiplantae;Prasinodermophyta	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+2818505	Myxococcota	root;cellular organisms;Bacteria;Myxococcota	22	22	14	14	14	20	30	23	56	117	34	28	43	32	22	24	51	10	46	33	28	7	4	38	24	10	15	17	18	12	81	38	13	41	60
+2827219	Candidatus Freyarchaeota	root;cellular organisms;Archaea;Asgard group;Candidatus Freyarchaeota	0	0	0	0	3	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3002442	Thermodesulfobiota	root;cellular organisms;Bacteria;Thermodesulfobiota	0	0	0	0	0	0	0	0	0	3	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3018035	Bdellovibrionota	root;cellular organisms;Bacteria;Bdellovibrionota	6	12	0	3	6	6	1	9	4	51	465	40	260	354	14	9	15	5	4	2	7	0	6	10	1	0	7	5	1	3	7	4	9	2	10
+3027942	Thermomicrobiota	root;cellular organisms;Bacteria;Terrabacteria group;Thermomicrobiota	0	0	0	0	0	3	0	0	0	0	0	0	1	0	1	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+3123113	Thermosulfidibacterota	root;cellular organisms;Bacteria;Thermosulfidibacterota	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
