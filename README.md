@@ -9,6 +9,8 @@ Respuesta transcripcional del alga roja *Gracilaria chilensis* (hospedero, **Gch
 | [`docs/METHODS.md`](docs/METHODS.md) | Texto de Métodos para el manuscrito (inglés), con versiones y parámetros reales |
 | [`docs/RESULTS.md`](docs/RESULTS.md) | **Resultados detallados**: QC por muestra, DEGs, rutas, epífito, microbiota (tablas) |
 | [`docs/AUDITORIA.md`](docs/AUDITORIA.md) | Auditoría global de scripts y resultados; índice de tablas exportadas |
+| [`docs/AUDITORIA_PROFUNDA.md`](docs/AUDITORIA_PROFUNDA.md) | **Auditoría profunda (15-12-2026): errores, verificaciones y comparación con el estándar del área** |
+| [`docs/TUTORIAL_DESeq2.md`](docs/TUTORIAL_DESeq2.md) | Tutorial: cómo se corrió DESeq2 paso a paso (tximport, diseño, contrastes A/B/C, LRT1/LRT2, ashr, TIN) |
 | [`docs/RESUMEN_AVANCES.md`](docs/RESUMEN_AVANCES.md) | Resumen de resultados y estado del proyecto (para el equipo) |
 | [`docs/ANALYSIS_LOG.md`](docs/ANALYSIS_LOG.md) | Registro fechado: qué se corrió, resultados de control de calidad, problemas y decisiones |
 | [`PIPELINE.md`](PIPELINE.md) | Diseño del análisis: glosario, preguntas del MS → análisis, comparaciones, advertencias de diseño |
@@ -72,6 +74,10 @@ BAM hospedero ─ 08 TIN (RSeQC) → covariable de integridad del ARN
 | R24 | [`24_integrate_chemistry.R`](scripts/R/24_integrate_chemistry.R) | Integración con H₂O₂ / fenólicos | ⏸ falta `data/chemistry.csv` |
 | R25 | [`25_microbiome.R`](scripts/R/25_microbiome.R) | Diversidad, PERMANOVA, ANCOM‑BC2 (entorno temporal `metaT_micro`) | ✅ |
 | R30 | [`30_export_tables.R`](scripts/R/30_export_tables.R) | Exporta todas las tablas (DESeq2, Kraken/Bracken, genes/rutas) a `results/tables/` + libros Excel | ✅ |
+| R31 | [`31_friendly_tables.R`](scripts/R/31_friendly_tables.R) + [`make_comparisons_schema.py`](scripts/make_comparisons_schema.py) | Tablas legibles en español, de Salmon a DESeq2 paso a paso y esquema de comparaciones (`results/tables/06_tablas_legibles/`) | ✅ |
+| R32 | [`32_friendly_tables_epiphyte.R`](scripts/R/32_friendly_tables_epiphyte.R) | Tabla legible del epífito, mismo formato que la del hospedero (`DESeq2_epifito_LEGIBLE.xlsx`) | ✅ |
+| R33 | [`33_cruces.R`](scripts/R/33_cruces.R) | Cruces de los 6 contrastes de infección: patrones por fase y fenotipo, UpSet y mapa de calor (`results/tables/07_cruces/`) | ✅ |
+| R34 | [`34_nucleo_anotacion.R`](scripts/R/34_nucleo_anotacion.R) | Anotación funcional y sobre-representación del núcleo de 189 genes (`results/tables/08_nucleo/`) | ✅ |
 
 Diagnósticos puntuales en [`scripts/checks/`](scripts/checks/).
 
@@ -116,7 +122,8 @@ Antes de enviar, revisar capacidad (`sinfo`, `squeue`) y ajustar `--nodelist` y 
 config/        samples.tsv, config.sh, imr_read_counts.tsv
 scripts/       pasos 00–12 (Slurm), R/ (análisis estadístico), checks/ (diagnósticos)
 docs/          METHODS.md, ANALYSIS_LOG.md
-metadata/      manifiesto y tablas del servicio de secuenciación
+metadata/      manifiesto, tablas del servicio de secuenciación e informe de calidad
+               del ARN (SSUNAB_informe_calidad_ARN_36muestras_Ago2026.pdf)
 tools/bin/     utilidades auxiliares (p. ej. reemplazo de wget)
 results/       solo tablas pequeñas se versionan (ver .gitignore)
 ```

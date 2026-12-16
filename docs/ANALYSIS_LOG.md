@@ -352,3 +352,181 @@ Se cuentan los géneros con q < 0,05 que además son robustos y pasan la prueba 
   - manifiesto y estadísticas de mapeo;
   - todas las tablas de `results/tables/` y las figuras en PDF.
 - **Excluido:** datos crudos, referencias, BAM/FASTQ, logs, la presentación .pptx y la planilla .xlsx del servicio. Se verificó que no hay credenciales ni correos.
+
+## 2026-12-15 · Guía de hojas y muestras de DESeq2
+
+- **Script:** `scripts/make_deseq2_sheet_guide.py` (`python3 -I`, nodo de login, solo lee tablas).
+- **Salida:** `results/tables/02_DESeq2_host/LEEME_hojas_y_muestras.txt`.
+- **Contenido:**
+  - cómo se construyen los contrastes y el signo del log2FC;
+  - las 35 muestras por grupo, con cepa, RQN y TIN;
+  - para cada una de las 17 hojas: la pregunta, el contraste, las muestras de cada lado, el n de muestras y el número de DEG (y la sensibilidad a TIN en la familia A).
+- **Aclaración:** las hojas del Excel contienen solo los genes con padj < 0,05; las tablas completas están en `<contraste>_DESeq2_results.tsv`.
+- Se agregó la guía a `results/tables.zip` y a `results/Usandizaga_metaT_github.zip`.
+
+## 2026-12-15 · Tablas legibles, de Salmon a DESeq2 y esquema de comparaciones
+
+- **Script R31** (`scripts/R/31_friendly_tables.R`, entorno metaT_micro, Slurm, n001, 4 CPU / 32 GB, ~40 s).
+  - Salida: `results/tables/06_tablas_legibles/`.
+  - No cambia ningún resultado: reorganiza los de R21 para leerlos sin conocer DESeq2.
+- **`DESeq2_hospedero_LEGIBLE.xlsx`:**
+  - hojas LEEME, Muestras y Resumen, más 17 comparaciones con nombre en palabras (A1–A6, B1–B6, C1–C3, LRT1–2);
+  - encabezado con la pregunta, las muestras comparadas y el número de genes que cambian;
+  - todos los genes probados (7.567), los significativos primero;
+  - columnas en español: Resultado en palabras, veces de cambio, medias por grupo, conteo normalizado de cada muestra usada, anotación, y al final las columnas técnicas;
+  - las hojas LRT omiten el log2FoldChange original (un solo coeficiente) y muestran en su lugar el log2 Inf/Ctrl de los 6 grupos.
+- **`Del_Salmon_a_DESeq2.xlsx`:**
+  - tabla de pasos y software;
+  - `quant.sf` crudo de Usand57;
+  - conteos por gen de tximport (7.901 genes, con marca de filtro);
+  - conteos normalizados;
+  - recorrido de Gchi|Gchil1542 en A1: Salmon → tximport → factor de normalización → medias → log2 a mano (−3,857) vs DESeq2 (−3,858) → Wald → FDR → ashr.
+- **Esquema** (`scripts/make_comparisons_schema.py` → `Esquema_comparaciones.svg`): los 12 grupos por fase con sus muestras, las flechas A/B/C con su número de genes y una leyenda con la pregunta de cada familia.
+- **Corrección durante la corrida:** `tx2gene.tsv` se leía con `|` como separador; se fuerza `sep = "\t"`.
+
+## 2026-12-15 · Auditoría profunda (datos, scripts y estándar del área)
+
+- **Informe:** [`docs/AUDITORIA_PROFUNDA.md`](AUDITORIA_PROFUNDA.md). Scripts de verificación en `scripts/checks/`
+  (`audit_readflow.py`, `audit_deseq2.R`, `audit_labels.R`, `audit_kraken.py`). Solo leen; no modifican resultados.
+- **Sin errores de cálculo.** Los 15 contrastes se reproducen desde `dds_group.rds` (dif. máx. log2FC 4,3e-14;
+  padj 6,7e-16) y las tablas exportadas coinciden con los originales (0 discrepancias de 15, tolerancia 1e-9).
+  Las 35 muestras cuadran en el flujo fastp → RiboDetector → Salmon y coinciden con los FASTQ del servicio.
+- **Cuatro hallazgos que cambian la interpretación:**
+  1. La carga del epífito en controles es 0 **por construcción** (los genes se definieron como <0,5 CPM en
+     controles). Sin filtrar hay 45–143 mil lecturas Ahum por control (0,33–1,15 %). La comparación S vs R
+     entre infectados sigue siendo válida.
+  2. El TIN es **mayor** en infectadas (91,3 vs 88,2; p = 0,0024), opuesto al RQN. Ajustar por TIN elimina
+     señal biológica: `DEG_TIN` es una cota inferior pesimista, no "los genes que sobreviven".
+  3. Indicios de **diseño pareado por cepa**: correlación de residuos C–I de 0,149 en la misma réplica vs
+     −0,071 en distinta (Wilcoxon p = 0,00089), concentrada en las resistentes. Pendiente confirmar con Sara.
+  4. Fenotipo y procedencia **completamente confundidos** (R = Caleta Lenga; S = Niebla/Corral): afecta a
+     toda la familia B y C.
+- **Problemas metodológicos:** conjuntos `Phenolic_biosyn` (4 genes), `Halogenation` (5, dominio PAP2
+  inespecífico) e `Immune_recept` (incluye PF00069, todas las quinasas) no son interpretables; `fgsea` con
+  `minSize = 3` por debajo del mínimo del área (10–15). Holm cubre contrastes, no conjuntos. `emmeans` usa z
+  asintótico en vez de t con 12 gl. PERMANOVA con SS de Tipo I (dependiente del orden) y `betadisper` sobre
+  12 grupos de n = 2–3 (sin potencia). Profundidad bacteriana de la fracción mRNA varía 35× y correlaciona
+  con el tratamiento (posible artefacto de detección en el R² = 0,203).
+- **Verificado y correcto:** validación de FASTQ (8/8 pruebas, 35/35 muestras), librería ISR consistente
+  (compat 1,000), metadatos sin discrepancias, dispersión paramétrica con 0 fallos de convergencia, contracción
+  ashr siempre hacia cero, solo 6 genes con Cook alto, etiquetas de muestra sin cambios de tubo, PCA coherente
+  (PC1 tratamiento R² 0,47; PC2 fenotipo 0,73).
+- **Sin desplazamiento global de expresión:** 44,9–54,8 % de estadísticos de Wald negativos y mediana ≈ 0 en los
+  15 contrastes, así que el resultado de `ROS_scavenging` no es un artefacto de normalización.
+- **Paper del grupo identificado:** Usandizaga et al. 2023, *J Appl Phycol*, DOI 10.1007/s10811-023-02998-x
+  (copia en mileniomash.cl). No se pudo extraer el texto: falta `poppler` en el servidor y Springer exige
+  autenticación. Pendiente comparar su sección de estadística.
+- **Observación:** `Oxylipin_lipid`, la vía de los trabajos previos del grupo (2005, 2011), solo sale en A_T_R
+  (NES +1,64; p = 0,022) y no sobrevive a Holm. Merece discusión explícita.
+
+## 2026-12-15 — Muestra faltante en M_S_C (machos sensibles control)
+
+- **Pregunta:** por qué M_S_C tiene n = 2 (Usand64, Usand65; réplicas 2 y 3).
+- **Archivos del servicio:** la muestra 63 no se envió a IMR. Por eso no tiene pocillo en la placa, ni índice
+  (Usand62_S38 → Usand64_S39), ni FASTQ, ni BAM. La pestaña `design` de la planilla de metadata ya declara n = 2.
+- **Motivo (Sara Usandizaga, 2026-12-15):** la réplica se descartó por mala calidad de ARN.
+- **Confirmado en el informe UNAB del FragmentAnalyzer:**
+  - Archivo: `raw_data/drive/Extraccion_RNA/SSUNAB - RNA alga SaraU (36) Ago2026 (1).pdf`, descargado de la
+    carpeta compartida "Extracción RNA".
+  - Muestra 63 (pocillo E8, corrida 2026-08-07): **RQN 1,4**, 25S/18S = 0,0, 81,5 ng/µL.
+  - Nanodrop (`Extracciones ARN- Proyecto de iniciación Sara. PUC.xlsx`): 45,4 ng/µL, 260/280 = 1,74,
+    260/230 = 1,68.
+- **Cruce con el manifiesto:** las 35 muestras secuenciadas coinciden exactamente con el informe UNAB en
+  concentración FA y RQN. En 72 y 73 el informe da 0,02 y 0,006 ng/µL con RQN 1,0 (carga fallida), por eso
+  quedan vacías en el manifiesto.
+- **Número 75:** no aparece en el informe UNAB (36 muestras: 57–74, 76–87, 103–108) ni en la planilla de
+  extracción. Es un hueco de numeración, no una muestra perdida.
+- **Actualizado:** `docs/METHODS.md` (párrafo de muestras), la nota de `make_deseq2_sheet_guide.py` y `LEEME_hojas_y_muestras.txt`.
+
+## 2026-12-15 — Bases de datos de anotación funcional (METHODS §2.6.6)
+
+- En `docs/METHODS.md` §2.6.6 agregué las versiones de las bases de datos, los parámetros y la cobertura de anotación.
+  Los datos salen de `logs/annot.46561.*`, `emapper.py --version`, la ruta Pfam de InterProScan y los
+  archivos de `results/11_annotation/`.
+- **Bases y versiones:**
+  - eggNOG 5.0.2, con eggNOG-mapper 2.1.15 y DIAMOND 2.0.15.
+  - Pfam 38.2, con InterProScan 5.78-109.0.
+  - dbCAN/CAZy: la base distribuida con dbCAN 5.2.9 (`/home/databases/dbcan/dbcan_db_5.2.9`, instalada el
+    30-09-2026). El release de CAZy no está registrado.
+  - Nombres GO: GO.db 3.22.0, ontología del 2025-07-22.
+  - Nombres KEGG: KEGGREST 1.50.0, consultado el 2026-12-14.
+- **Cobertura:**
+
+  | Especie | eggNOG | Pfam | GO | KO | Ruta KEGG | CAZyme (≥2 métodos) |
+  |---|---|---|---|---|---|---|
+  | Gchi (de 8.042) | 4.749 | 5.348 | 3.148 | 3.665 | 2.611 | 171 |
+  | Ahum (de 44.623) | 18.947 | 19.511 | 12.468 | 14.395 | 10.556 | 328 |
+- **Referencias agregadas:** Buchfink 2021, Drula 2022, Huerta-Cepas 2019 y Mistry 2021.
+
+## 2026-12-15 — Tabla legible del epífito (R32, trabajo 46855)
+
+- `scripts/R/32_friendly_tables_epiphyte.R` genera `results/tables/06_tablas_legibles/DESeq2_epifito_LEGIBLE.xlsx`
+  con el mismo formato que el libro del hospedero: LEEME, Muestras (las 18 infectadas), Resumen,
+  Carga del epifito y E1-E3 (epífito sobre hospedero Sensible vs Resistente, por fase).
+- **Control de reproducibilidad:** los contrastes se recalculan desde `dds_epiphyte.rds` y coinciden con los TSV de
+  `22_epiphyte/` (dif. máx. log2FC MLE 5,3e-15; padj 5,6e-16; 1.577 genes en los tres).
+- **Diferencia respecto de `Epiphyte.xlsx`:** se añadió la contracción con ashr (R22 solo exportaba el MLE), para que
+  la columna "Veces de cambio" no se dispare en genes con pocas lecturas. El MLE se conserva en las columnas TÉCNICO
+  y el FDR no cambia.
+- **Resultados (sin novedad respecto de R22):** 0 genes significativos en hembra, 2 en macho (ambos más altos sobre
+  hospedero resistente) y 0 en tetrasporofito, de 1.577 probados.
+
+## 2026-12-15 — Cruces de los contrastes de infección (R33, trabajo 46857)
+
+- `scripts/R/33_cruces.R` cruza los 6 contrastes de la familia A (Infectado vs Control) para reducir las listas.
+- **Criterios acordados con el usuario:** DEG = padj < 0,05 **sin** filtro de fold change (la marca de 2 veces va
+  como columna, no redefine nada); "los genes de una fase" = los que responden en su sensible **o** en su
+  resistente (unión); log2 contraídos con ashr.
+- **Salidas:** `results/tables/07_cruces/` con `Cruces_infeccion_LEGIBLE.xlsx` (LEEME, Resumen, Matriz de cruces,
+  Nucleo 3 fases, Control interaccion), `matriz_cruces.tsv`, dos UpSet y el mapa de calor del núcleo.
+- **Resultados:** unión de los 6 contrastes = 3.284 genes de 7.567 probados.
+  - Patrón por fase: Hembra+Tetra 987; solo Hembra 912; solo Tetra 638; solo Macho 332; **las 3 fases (núcleo) 189**;
+    Hembra+Macho 135; Macho+Tetra 91.
+  - Por fenotipo: S y R 1.477; solo R 962; solo S 845.
+  - Dirección: 1.831 bajan en todas, 1.357 suben en todas, 96 mixtos.
+  - Con algún cambio > 2 veces: 1.106 de 3.284.
+- **Control contra las pruebas formales (el dato importante):** las categorías "exclusivas" casi no están
+  respaldadas por la interacción. De los 845 genes "solo Sensible", únicamente 10 (1,2 %) tienen alguna hoja C
+  significativa; de los 962 "solo Resistente", 6 (0,6 %). De los patrones por fase, el LRT2 respalda entre 0 y 2
+  genes por categoría (0–0,5 %). Es decir: la exclusividad observada en los cruces no se sostiene como diferencia
+  estadística, y es compatible con diferencias de potencia entre grupos (p. ej. macho sensible control con n = 2).
+- **Error corregido durante la sesión:** los conteos de DEG por contraste que se habían reportado antes en el chat
+  (1.407/1.930/2.300/720/1.952/1.421) eran incorrectos: un `awk` contaba también las filas con padj vacío. Los
+  correctos son 1.254 (F_S), 1.777 (F_R), 243 (M_S), 567 (M_R), 1.653 (T_S) y 830 (T_R), y coinciden con las
+  tablas publicadas y con la auditoría.
+
+## 2026-12-15 — Anotación funcional del núcleo de 189 genes (R34, trabajo 46861)
+
+- `scripts/R/34_nucleo_anotacion.R` hace sobre-representación (hipergeométrica, BH dentro de cada librería y grupo)
+  del núcleo frente a los 7.567 genes probados, en GO, rutas KEGG, Pfam, COG y los conjuntos curados.
+  Se analiza el núcleo completo y, por separado, los 128 que bajan y los 32 que suben en todas las comparaciones.
+  Salidas en `results/tables/08_nucleo/`.
+- **Composición:** 189 genes = 128 bajan en todas, 32 suben en todas, 29 mixtos. Con descripción funcional de
+  eggNOG: 132 de 189.
+- **Resultado dominante: traducción y ribosoma.** COG J con 32 genes frente a 9,1 esperados (3,5×, FDR 4,1e-9);
+  GO:0022626 ribosoma citosólico 23 de 112 (8,2×, FDR 2,9e-12); KEGG map03010 Ribosome 19 genes (6,2×, FDR 6,7e-9).
+- **Términos significativos (FDR < 0,05):** 284 de 2.407 probados. Por librería, en el núcleo completo: 89 GO,
+  12 KEGG, 11 Pfam, 1 COG, 0 curados. **Aviso:** las 4.357 categorías GO están anidadas, así que buena parte de
+  esos 89 términos son el mismo bloque ribosomal contado a distintos niveles de la jerarquía, no 89 señales.
+- **Los 32 que suben no dan casi nada:** 0 términos GO, 2 KEGG y 1 Pfam con FDR < 0,05.
+- **Conjuntos curados:** `ROS_scavenging` sale solo en el subgrupo de los 128 que bajan, con 4 genes frente a 1,03
+  esperados (3,88×, p 0,019, FDR 0,039). En el núcleo completo no alcanza (4 genes, p 0,065, FDR 0,13).
+  `Immune_recept` no sale en ningún grupo.
+- **Fragilidad:** la mayoría de los términos Pfam significativos se apoyan en 2 genes (p. ej. Chlorophyll A-B
+  binding 2 genes, 59× en el subgrupo que sube). Con listas de 32-189 genes, un gen mueve el resultado.
+- **Errores corregidos durante la ejecución:** (1) en la primera versión la librería Pfam quedó vacía porque los
+  IDs de `Gchi.pfam.tsv` son de proteína (`Gchil7274.t1`) y los genes llevan el prefijo `Gchi|`; (2) antes, en R33,
+  una función propia llamada `get` chocaba con la de R.
+
+## 2026-12-15 — Informe de calidad del ARN incorporado al repositorio
+
+- Se copió el informe del FragmentAnalyzer del Servicio de Secuenciación UNAB a
+  `metadata/SSUNAB_informe_calidad_ARN_36muestras_Ago2026.pdf` (original en el Drive compartido:
+  `Extraccion_RNA/SSUNAB - RNA alga SaraU (36) Ago2026 (1).pdf`; md5 bc23d2f4615b4fd0cc0cb93dcc519bfa,
+  mismo archivo, solo se renombró para quitar espacios y paréntesis).
+- Contiene concentración (Nanodrop y FragmentAnalyzer), razón 25S/18S y RQN de las 36 muestras del
+  proyecto (57–74, 76–87, 103–108). Es el respaldo documental de dos hechos ya registrados:
+  la muestra 63 (tercera réplica macho sensible control) tiene RQN 1,4 y 25S/18S 0,0, por lo que no se
+  secuenció; y las muestras 72 y 73 fallaron la carga en el equipo (0,0226 y 0,0061 ng/µL, RQN 1,0).
+- Verificado antes de publicar: el texto del PDF no contiene direcciones de correo ni datos personales.
+- Zips `results/Usandizaga_metaT_github.zip` y `results/tables.zip` regenerados para incluirlo.

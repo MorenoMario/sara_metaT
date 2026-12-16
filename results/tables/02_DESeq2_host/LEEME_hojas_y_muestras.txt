@@ -1,0 +1,418 @@
+====================================================================================================
+GUÍA DE HOJAS Y MUESTRAS — DESeq2_host.xlsx  (carpeta 02_DESeq2_host/)
+Proyecto: metatranscriptómica Gracilaria chilensis (hospedero) × Acrochaetium humile (epífito)
+Generado por scripts/make_deseq2_sheet_guide.py a partir de colData.tsv y DEG_summary.tsv
+====================================================================================================
+
+1. CÓMO SE CONSTRUYEN LAS COMPARACIONES
+----------------------------------------------------------------------------------------------------
+Modelo DESeq2: ~ 0 + group  (12 grupos = fase × fenotipo × tratamiento; modelo de medias por celda).
+Conteos: Salmon (índice dual Gchi + Ahum) -> tximport; solo genes del hospedero (Gchi), 7.567 genes
+probados tras el filtro de expresión.
+
+IMPORTANTE: el modelo se ajusta UNA vez con las 35 muestras. Todas las muestras contribuyen a la
+normalización (size factors) y a la estimación de la dispersión de cada gen, pero cada contraste
+compara SOLO las medias de los grupos indicados abajo. Por eso, aunque un contraste "use" 6 muestras,
+su significancia se apoya en la variabilidad estimada con las 35.
+
+Nombre de hoja = FAMILIA _ FASE _ GRUPO FIJO _ COMPARACIÓN
+  Familia A  : efecto de la infección (Infectado vs Control) dentro de fase × fenotipo   (6 hojas)
+  Familia B  : diferencia entre fenotipos (Sensible vs Resistente) dentro de fase × tratamiento (6 hojas)
+  Familia C  : interacción (I−C)_S − (I−C)_R dentro de cada fase: ¿responde distinto S que R? (3 hojas)
+  LRT        : pruebas globales de razón de verosimilitud (2 hojas)
+  DEG_summary: conteo de genes significativos por contraste (1 hoja)
+Fases: F = gametofito femenino · M = gametofito masculino · T = tetrasporofito
+Fenotipo: S = Sensible · R = Resistente      Tratamiento: C = Control · I = Infectado
+
+Signo del log2FoldChange (lado "+" vs lado "−" de cada contraste):
+  A_*_IvsC        : + = más expresado en INFECTADO   ; − = más expresado en CONTROL (reprimido por infección)
+  B_*_SvsR        : + = más expresado en SENSIBLE    ; − = más expresado en RESISTENTE
+  C_*_interaction : + = la infección sube el gen más en S que en R (o lo baja menos en S que en R)
+
+Columnas de cada hoja de contraste:
+  gene                 ID del gen (Gchi|GchilNNNN)
+  baseMean             media de conteos normalizados en las 35 muestras
+  log2FoldChange       cambio log2 (MLE, sin contraer): 1 = doble, −1 = mitad
+  lfcSE                error estándar del log2FoldChange
+  stat                 estadístico de Wald
+  pvalue               valor p sin corregir
+  padj                 valor p ajustado Benjamini-Hochberg (FDR) dentro del contraste; DEG si padj < 0,05
+                       (NA = gen excluido por filtrado independiente o por outlier de Cook)
+  log2FoldChange_ashr  log2FC contraído con ashr (más conservador en genes poco expresados) -> el que conviene reportar
+  Preferred_name ... CAZyme_dbCAN   anotación funcional (eggNOG-mapper, Pfam, dbCAN)
+
+OJO: las hojas del Excel (A_*, B_*, C_*, LRT_*) contienen SOLO los genes con padj < 0,05.
+La tabla completa (los 7.567 genes, incluidos los no significativos) está en los TSV de esta carpeta:
+  <hoja>_DESeq2_results.tsv  = todos los genes probados
+  <hoja>_DEG_padj05.tsv      = solo genes con padj < 0,05 (= contenido de la hoja del Excel)
+
+2. MUESTRAS POR GRUPO (35 en total)
+----------------------------------------------------------------------------------------------------
+    Grupo: F_S_C = Gametofito femenino (haploide) · Sensible · Control  (n = 3)
+        - Usand57   réplica 1  cepa Niebla        RQN 5.7            TIN 89.2
+        - Usand58   réplica 2  cepa Niebla        RQN 7.4            TIN 91.6
+        - Usand59   réplica 3  cepa Corral        RQN 6.8            TIN 92.5
+    Grupo: F_S_I = Gametofito femenino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand76   réplica 1  cepa Niebla        RQN 3              TIN 94.0
+        - Usand77   réplica 2  cepa Niebla        RQN 3.2            TIN 93.6
+        - Usand78   réplica 3  cepa Corral        RQN 3.3            TIN 94.9
+    Grupo: F_R_C = Gametofito femenino (haploide) · Resistente · Control  (n = 3)
+        - Usand66   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 83.5
+        - Usand67   réplica 2  cepa Caleta Lenga  RQN 6.9            TIN 89.0
+        - Usand68   réplica 3  cepa Caleta Lenga  RQN 5.6            TIN 82.4
+    Grupo: F_R_I = Gametofito femenino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand79   réplica 1  cepa Caleta Lenga  RQN 3.2            TIN 92.4
+        - Usand80   réplica 2  cepa Caleta Lenga  RQN 3.9            TIN 93.3
+        - Usand81   réplica 3  cepa Caleta Lenga  RQN 4.1            TIN 90.3
+    Grupo: M_S_C = Gametofito masculino (haploide) · Sensible · Control  (n = 2)
+        - Usand64   réplica 2  cepa Niebla        RQN 4.8            TIN 88.3
+        - Usand65   réplica 3  cepa Niebla        RQN 4.7            TIN 89.4
+    Grupo: M_S_I = Gametofito masculino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand103  réplica 1  cepa Niebla        RQN 8.2            TIN 92.5
+        - Usand104  réplica 2  cepa Niebla        RQN 9.1            TIN 91.8
+        - Usand105  réplica 3  cepa Niebla        RQN 4.1            TIN 90.5
+    Grupo: M_R_C = Gametofito masculino (haploide) · Resistente · Control  (n = 3)
+        - Usand72   réplica 1  cepa Caleta Lenga  RQN NA (falló FA)  TIN 84.6
+        - Usand73   réplica 2  cepa Caleta Lenga  RQN NA (falló FA)  TIN 82.8
+        - Usand74   réplica 3  cepa Caleta Lenga  RQN 7.1            TIN 86.1
+    Grupo: M_R_I = Gametofito masculino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand106  réplica 1  cepa Caleta Lenga  RQN 7.2            TIN 89.4
+        - Usand107  réplica 2  cepa Caleta Lenga  RQN 9.3            TIN 92.3
+        - Usand108  réplica 3  cepa Caleta Lenga  RQN 9.5            TIN 90.7
+    Grupo: T_S_C = Tetrasporofito (diploide) · Sensible · Control  (n = 3)
+        - Usand60   réplica 1  cepa Niebla        RQN 7.4            TIN 87.7
+        - Usand61   réplica 2  cepa Corral        RQN 7.2            TIN 92.6
+        - Usand62   réplica 3  cepa Corral        RQN 6.6            TIN 89.4
+    Grupo: T_S_I = Tetrasporofito (diploide) · Sensible · Infectado  (n = 3)
+        - Usand82   réplica 1  cepa Niebla        RQN 4.3            TIN 85.3
+        - Usand83   réplica 2  cepa Corral        RQN 3.4            TIN 90.9
+        - Usand84   réplica 3  cepa Corral        RQN 3.4            TIN 90.9
+    Grupo: T_R_C = Tetrasporofito (diploide) · Resistente · Control  (n = 3)
+        - Usand69   réplica 1  cepa Caleta Lenga  RQN 7              TIN 89.8
+        - Usand70   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.7
+        - Usand71   réplica 3  cepa Caleta Lenga  RQN 6.8            TIN 89.4
+    Grupo: T_R_I = Tetrasporofito (diploide) · Resistente · Infectado  (n = 3)
+        - Usand85   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 90.5
+        - Usand86   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.1
+        - Usand87   réplica 3  cepa Caleta Lenga  RQN 10             TIN 89.2
+
+Notas sobre las muestras:
+  · M_S_C (machos sensibles control) tiene n = 2 (Usand64, Usand65); no hay réplica 1 (la muestra 63 no se
+    secuenció por ARN degradado, RQN 1,4 en el informe UNAB). Los contrastes que usan este grupo (A_M_S_IvsC, B_M_C_SvsR, C_M_interaction)
+    tienen menos potencia.
+  · Usand72 y Usand73 (M_R_C): falló la carga en FragmentAnalyzer, no tienen RQN; sí tienen TIN y se
+    incluyeron en todos los análisis.
+  · Las infectadas F (S y R) y T sensibles tienen RQN bajo (3,0–4,3), pero TIN alto (85–95): el ARN de
+    los transcritos mapeados está íntegro. Ver la sensibilidad a TIN más abajo.
+  · Cepa (strain_origin): los Resistentes son todos de Caleta Lenga; los Sensibles son de Niebla y Corral.
+    Por lo tanto 'fenotipo' y 'origen de la cepa' están confundidos y no se pueden separar.
+
+3. DETALLE HOJA POR HOJA
+----------------------------------------------------------------------------------------------------
+[01] Hoja A_F_R_IvsC
+    Pregunta: ¿qué genes cambian con la infección en gametofito femenino (haploide) resistente?
+    Contraste: media(F_R_I) − media(F_R_C)
+    Lado + : F_R_I = Gametofito femenino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand79   réplica 1  cepa Caleta Lenga  RQN 3.2            TIN 92.4
+        - Usand80   réplica 2  cepa Caleta Lenga  RQN 3.9            TIN 93.3
+        - Usand81   réplica 3  cepa Caleta Lenga  RQN 4.1            TIN 90.3
+    Lado − : F_R_C = Gametofito femenino (haploide) · Resistente · Control  (n = 3)
+        - Usand66   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 83.5
+        - Usand67   réplica 2  cepa Caleta Lenga  RQN 6.9            TIN 89.0
+        - Usand68   réplica 3  cepa Caleta Lenga  RQN 5.6            TIN 82.4
+    Muestras usadas: 6  (IDs 79, 80, 81 vs 66, 67, 68)
+    Resultado: 1777 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 127 arriba, 466 abajo)
+    Sensibilidad TIN (mismo contraste + TIN como covariable): 749 DEG; 707 compartidos con el análisis base; r(log2FC) = 0.59
+      -> tabla: TIN_sensitivity/A_F_R_IvsC_TINadj_DESeq2_results.tsv
+
+[02] Hoja A_F_S_IvsC
+    Pregunta: ¿qué genes cambian con la infección en gametofito femenino (haploide) sensible?
+    Contraste: media(F_S_I) − media(F_S_C)
+    Lado + : F_S_I = Gametofito femenino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand76   réplica 1  cepa Niebla        RQN 3              TIN 94.0
+        - Usand77   réplica 2  cepa Niebla        RQN 3.2            TIN 93.6
+        - Usand78   réplica 3  cepa Corral        RQN 3.3            TIN 94.9
+    Lado − : F_S_C = Gametofito femenino (haploide) · Sensible · Control  (n = 3)
+        - Usand57   réplica 1  cepa Niebla        RQN 5.7            TIN 89.2
+        - Usand58   réplica 2  cepa Niebla        RQN 7.4            TIN 91.6
+        - Usand59   réplica 3  cepa Corral        RQN 6.8            TIN 92.5
+    Muestras usadas: 6  (IDs 76, 77, 78 vs 57, 58, 59)
+    Resultado: 1254 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 45 arriba, 310 abajo)
+    Sensibilidad TIN (mismo contraste + TIN como covariable): 964 DEG; 885 compartidos con el análisis base; r(log2FC) = 0.93
+      -> tabla: TIN_sensitivity/A_F_S_IvsC_TINadj_DESeq2_results.tsv
+
+[03] Hoja A_M_R_IvsC
+    Pregunta: ¿qué genes cambian con la infección en gametofito masculino (haploide) resistente?
+    Contraste: media(M_R_I) − media(M_R_C)
+    Lado + : M_R_I = Gametofito masculino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand106  réplica 1  cepa Caleta Lenga  RQN 7.2            TIN 89.4
+        - Usand107  réplica 2  cepa Caleta Lenga  RQN 9.3            TIN 92.3
+        - Usand108  réplica 3  cepa Caleta Lenga  RQN 9.5            TIN 90.7
+    Lado − : M_R_C = Gametofito masculino (haploide) · Resistente · Control  (n = 3)
+        - Usand72   réplica 1  cepa Caleta Lenga  RQN NA (falló FA)  TIN 84.6
+        - Usand73   réplica 2  cepa Caleta Lenga  RQN NA (falló FA)  TIN 82.8
+        - Usand74   réplica 3  cepa Caleta Lenga  RQN 7.1            TIN 86.1
+    Muestras usadas: 6  (IDs 106, 107, 108 vs 72, 73, 74)
+    Resultado: 567 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 25 arriba, 96 abajo)
+    Sensibilidad TIN (mismo contraste + TIN como covariable): 39 DEG; 38 compartidos con el análisis base; r(log2FC) = 0.73
+      -> tabla: TIN_sensitivity/A_M_R_IvsC_TINadj_DESeq2_results.tsv
+
+[04] Hoja A_M_S_IvsC
+    Pregunta: ¿qué genes cambian con la infección en gametofito masculino (haploide) sensible?
+    Contraste: media(M_S_I) − media(M_S_C)
+    Lado + : M_S_I = Gametofito masculino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand103  réplica 1  cepa Niebla        RQN 8.2            TIN 92.5
+        - Usand104  réplica 2  cepa Niebla        RQN 9.1            TIN 91.8
+        - Usand105  réplica 3  cepa Niebla        RQN 4.1            TIN 90.5
+    Lado − : M_S_C = Gametofito masculino (haploide) · Sensible · Control  (n = 2)
+        - Usand64   réplica 2  cepa Niebla        RQN 4.8            TIN 88.3
+        - Usand65   réplica 3  cepa Niebla        RQN 4.7            TIN 89.4
+    Muestras usadas: 5  (IDs 103, 104, 105 vs 64, 65)
+    Resultado: 243 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 27 arriba, 42 abajo)
+    Sensibilidad TIN (mismo contraste + TIN como covariable): 139 DEG; 128 compartidos con el análisis base; r(log2FC) = 0.93
+      -> tabla: TIN_sensitivity/A_M_S_IvsC_TINadj_DESeq2_results.tsv
+
+[05] Hoja A_T_R_IvsC
+    Pregunta: ¿qué genes cambian con la infección en tetrasporofito (diploide) resistente?
+    Contraste: media(T_R_I) − media(T_R_C)
+    Lado + : T_R_I = Tetrasporofito (diploide) · Resistente · Infectado  (n = 3)
+        - Usand85   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 90.5
+        - Usand86   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.1
+        - Usand87   réplica 3  cepa Caleta Lenga  RQN 10             TIN 89.2
+    Lado − : T_R_C = Tetrasporofito (diploide) · Resistente · Control  (n = 3)
+        - Usand69   réplica 1  cepa Caleta Lenga  RQN 7              TIN 89.8
+        - Usand70   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.7
+        - Usand71   réplica 3  cepa Caleta Lenga  RQN 6.8            TIN 89.4
+    Muestras usadas: 6  (IDs 85, 86, 87 vs 69, 70, 71)
+    Resultado: 830 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 62 arriba, 200 abajo)
+    Sensibilidad TIN (mismo contraste + TIN como covariable): 847 DEG; 812 compartidos con el análisis base; r(log2FC) = 0.96
+      -> tabla: TIN_sensitivity/A_T_R_IvsC_TINadj_DESeq2_results.tsv
+
+[06] Hoja A_T_S_IvsC
+    Pregunta: ¿qué genes cambian con la infección en tetrasporofito (diploide) sensible?
+    Contraste: media(T_S_I) − media(T_S_C)
+    Lado + : T_S_I = Tetrasporofito (diploide) · Sensible · Infectado  (n = 3)
+        - Usand82   réplica 1  cepa Niebla        RQN 4.3            TIN 85.3
+        - Usand83   réplica 2  cepa Corral        RQN 3.4            TIN 90.9
+        - Usand84   réplica 3  cepa Corral        RQN 3.4            TIN 90.9
+    Lado − : T_S_C = Tetrasporofito (diploide) · Sensible · Control  (n = 3)
+        - Usand60   réplica 1  cepa Niebla        RQN 7.4            TIN 87.7
+        - Usand61   réplica 2  cepa Corral        RQN 7.2            TIN 92.6
+        - Usand62   réplica 3  cepa Corral        RQN 6.6            TIN 89.4
+    Muestras usadas: 6  (IDs 82, 83, 84 vs 60, 61, 62)
+    Resultado: 1653 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 111 arriba, 387 abajo)
+    Sensibilidad TIN (mismo contraste + TIN como covariable): 1636 DEG; 1596 compartidos con el análisis base; r(log2FC) = 0.97
+      -> tabla: TIN_sensitivity/A_T_S_IvsC_TINadj_DESeq2_results.tsv
+
+[07] Hoja B_F_C_SvsR
+    Pregunta: ¿qué genes difieren entre Sensible y Resistente en gametofito femenino (haploide) control?
+    (diferencia basal entre cepas/fenotipos, sin epífito)
+    Contraste: media(F_S_C) − media(F_R_C)
+    Lado + : F_S_C = Gametofito femenino (haploide) · Sensible · Control  (n = 3)
+        - Usand57   réplica 1  cepa Niebla        RQN 5.7            TIN 89.2
+        - Usand58   réplica 2  cepa Niebla        RQN 7.4            TIN 91.6
+        - Usand59   réplica 3  cepa Corral        RQN 6.8            TIN 92.5
+    Lado − : F_R_C = Gametofito femenino (haploide) · Resistente · Control  (n = 3)
+        - Usand66   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 83.5
+        - Usand67   réplica 2  cepa Caleta Lenga  RQN 6.9            TIN 89.0
+        - Usand68   réplica 3  cepa Caleta Lenga  RQN 5.6            TIN 82.4
+    Muestras usadas: 6  (IDs 57, 58, 59 vs 66, 67, 68)
+    Resultado: 337 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 35 arriba, 14 abajo)
+
+[08] Hoja B_F_I_SvsR
+    Pregunta: ¿qué genes difieren entre Sensible y Resistente en gametofito femenino (haploide) infectado?
+    (diferencia entre fenotipos bajo infección)
+    Contraste: media(F_S_I) − media(F_R_I)
+    Lado + : F_S_I = Gametofito femenino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand76   réplica 1  cepa Niebla        RQN 3              TIN 94.0
+        - Usand77   réplica 2  cepa Niebla        RQN 3.2            TIN 93.6
+        - Usand78   réplica 3  cepa Corral        RQN 3.3            TIN 94.9
+    Lado − : F_R_I = Gametofito femenino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand79   réplica 1  cepa Caleta Lenga  RQN 3.2            TIN 92.4
+        - Usand80   réplica 2  cepa Caleta Lenga  RQN 3.9            TIN 93.3
+        - Usand81   réplica 3  cepa Caleta Lenga  RQN 4.1            TIN 90.3
+    Muestras usadas: 6  (IDs 76, 77, 78 vs 79, 80, 81)
+    Resultado: 20 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 12 arriba, 4 abajo)
+
+[09] Hoja B_M_C_SvsR
+    Pregunta: ¿qué genes difieren entre Sensible y Resistente en gametofito masculino (haploide) control?
+    (diferencia basal entre cepas/fenotipos, sin epífito)
+    Contraste: media(M_S_C) − media(M_R_C)
+    Lado + : M_S_C = Gametofito masculino (haploide) · Sensible · Control  (n = 2)
+        - Usand64   réplica 2  cepa Niebla        RQN 4.8            TIN 88.3
+        - Usand65   réplica 3  cepa Niebla        RQN 4.7            TIN 89.4
+    Lado − : M_R_C = Gametofito masculino (haploide) · Resistente · Control  (n = 3)
+        - Usand72   réplica 1  cepa Caleta Lenga  RQN NA (falló FA)  TIN 84.6
+        - Usand73   réplica 2  cepa Caleta Lenga  RQN NA (falló FA)  TIN 82.8
+        - Usand74   réplica 3  cepa Caleta Lenga  RQN 7.1            TIN 86.1
+    Muestras usadas: 5  (IDs 64, 65 vs 72, 73, 74)
+    Resultado: 633 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 210 arriba, 121 abajo)
+
+[10] Hoja B_M_I_SvsR
+    Pregunta: ¿qué genes difieren entre Sensible y Resistente en gametofito masculino (haploide) infectado?
+    (diferencia entre fenotipos bajo infección)
+    Contraste: media(M_S_I) − media(M_R_I)
+    Lado + : M_S_I = Gametofito masculino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand103  réplica 1  cepa Niebla        RQN 8.2            TIN 92.5
+        - Usand104  réplica 2  cepa Niebla        RQN 9.1            TIN 91.8
+        - Usand105  réplica 3  cepa Niebla        RQN 4.1            TIN 90.5
+    Lado − : M_R_I = Gametofito masculino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand106  réplica 1  cepa Caleta Lenga  RQN 7.2            TIN 89.4
+        - Usand107  réplica 2  cepa Caleta Lenga  RQN 9.3            TIN 92.3
+        - Usand108  réplica 3  cepa Caleta Lenga  RQN 9.5            TIN 90.7
+    Muestras usadas: 6  (IDs 103, 104, 105 vs 106, 107, 108)
+    Resultado: 125 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 44 arriba, 16 abajo)
+
+[11] Hoja B_T_C_SvsR
+    Pregunta: ¿qué genes difieren entre Sensible y Resistente en tetrasporofito (diploide) control?
+    (diferencia basal entre cepas/fenotipos, sin epífito)
+    Contraste: media(T_S_C) − media(T_R_C)
+    Lado + : T_S_C = Tetrasporofito (diploide) · Sensible · Control  (n = 3)
+        - Usand60   réplica 1  cepa Niebla        RQN 7.4            TIN 87.7
+        - Usand61   réplica 2  cepa Corral        RQN 7.2            TIN 92.6
+        - Usand62   réplica 3  cepa Corral        RQN 6.6            TIN 89.4
+    Lado − : T_R_C = Tetrasporofito (diploide) · Resistente · Control  (n = 3)
+        - Usand69   réplica 1  cepa Caleta Lenga  RQN 7              TIN 89.8
+        - Usand70   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.7
+        - Usand71   réplica 3  cepa Caleta Lenga  RQN 6.8            TIN 89.4
+    Muestras usadas: 6  (IDs 60, 61, 62 vs 69, 70, 71)
+    Resultado: 34 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 14 arriba, 11 abajo)
+
+[12] Hoja B_T_I_SvsR
+    Pregunta: ¿qué genes difieren entre Sensible y Resistente en tetrasporofito (diploide) infectado?
+    (diferencia entre fenotipos bajo infección)
+    Contraste: media(T_S_I) − media(T_R_I)
+    Lado + : T_S_I = Tetrasporofito (diploide) · Sensible · Infectado  (n = 3)
+        - Usand82   réplica 1  cepa Niebla        RQN 4.3            TIN 85.3
+        - Usand83   réplica 2  cepa Corral        RQN 3.4            TIN 90.9
+        - Usand84   réplica 3  cepa Corral        RQN 3.4            TIN 90.9
+    Lado − : T_R_I = Tetrasporofito (diploide) · Resistente · Infectado  (n = 3)
+        - Usand85   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 90.5
+        - Usand86   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.1
+        - Usand87   réplica 3  cepa Caleta Lenga  RQN 10             TIN 89.2
+    Muestras usadas: 6  (IDs 82, 83, 84 vs 85, 86, 87)
+    Resultado: 131 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 14 arriba, 15 abajo)
+
+[13] Hoja C_F_interaction
+    Pregunta: en gametofito femenino (haploide), ¿la respuesta a la infección difiere entre Sensible y Resistente?
+    Contraste: [media(F_S_I) − media(F_S_C)] − [media(F_R_I) − media(F_R_C)]
+    Es la diferencia entre las hojas A_F_S_IvsC y A_F_R_IvsC, probada formalmente.
+    S infectado  (+): F_S_I = Gametofito femenino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand76   réplica 1  cepa Niebla        RQN 3              TIN 94.0
+        - Usand77   réplica 2  cepa Niebla        RQN 3.2            TIN 93.6
+        - Usand78   réplica 3  cepa Corral        RQN 3.3            TIN 94.9
+    S control    (−): F_S_C = Gametofito femenino (haploide) · Sensible · Control  (n = 3)
+        - Usand57   réplica 1  cepa Niebla        RQN 5.7            TIN 89.2
+        - Usand58   réplica 2  cepa Niebla        RQN 7.4            TIN 91.6
+        - Usand59   réplica 3  cepa Corral        RQN 6.8            TIN 92.5
+    R infectado  (−): F_R_I = Gametofito femenino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand79   réplica 1  cepa Caleta Lenga  RQN 3.2            TIN 92.4
+        - Usand80   réplica 2  cepa Caleta Lenga  RQN 3.9            TIN 93.3
+        - Usand81   réplica 3  cepa Caleta Lenga  RQN 4.1            TIN 90.3
+    R control    (+): F_R_C = Gametofito femenino (haploide) · Resistente · Control  (n = 3)
+        - Usand66   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 83.5
+        - Usand67   réplica 2  cepa Caleta Lenga  RQN 6.9            TIN 89.0
+        - Usand68   réplica 3  cepa Caleta Lenga  RQN 5.6            TIN 82.4
+    Muestras usadas: 12 (los 4 grupos de la fase)
+    Resultado: 1 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 1 arriba, 0 abajo)
+
+[14] Hoja C_M_interaction
+    Pregunta: en gametofito masculino (haploide), ¿la respuesta a la infección difiere entre Sensible y Resistente?
+    Contraste: [media(M_S_I) − media(M_S_C)] − [media(M_R_I) − media(M_R_C)]
+    Es la diferencia entre las hojas A_M_S_IvsC y A_M_R_IvsC, probada formalmente.
+    S infectado  (+): M_S_I = Gametofito masculino (haploide) · Sensible · Infectado  (n = 3)
+        - Usand103  réplica 1  cepa Niebla        RQN 8.2            TIN 92.5
+        - Usand104  réplica 2  cepa Niebla        RQN 9.1            TIN 91.8
+        - Usand105  réplica 3  cepa Niebla        RQN 4.1            TIN 90.5
+    S control    (−): M_S_C = Gametofito masculino (haploide) · Sensible · Control  (n = 2)
+        - Usand64   réplica 2  cepa Niebla        RQN 4.8            TIN 88.3
+        - Usand65   réplica 3  cepa Niebla        RQN 4.7            TIN 89.4
+    R infectado  (−): M_R_I = Gametofito masculino (haploide) · Resistente · Infectado  (n = 3)
+        - Usand106  réplica 1  cepa Caleta Lenga  RQN 7.2            TIN 89.4
+        - Usand107  réplica 2  cepa Caleta Lenga  RQN 9.3            TIN 92.3
+        - Usand108  réplica 3  cepa Caleta Lenga  RQN 9.5            TIN 90.7
+    R control    (+): M_R_C = Gametofito masculino (haploide) · Resistente · Control  (n = 3)
+        - Usand72   réplica 1  cepa Caleta Lenga  RQN NA (falló FA)  TIN 84.6
+        - Usand73   réplica 2  cepa Caleta Lenga  RQN NA (falló FA)  TIN 82.8
+        - Usand74   réplica 3  cepa Caleta Lenga  RQN 7.1            TIN 86.1
+    Muestras usadas: 11 (los 4 grupos de la fase)
+    Resultado: 22 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 14 arriba, 6 abajo)
+
+[15] Hoja C_T_interaction
+    Pregunta: en tetrasporofito (diploide), ¿la respuesta a la infección difiere entre Sensible y Resistente?
+    Contraste: [media(T_S_I) − media(T_S_C)] − [media(T_R_I) − media(T_R_C)]
+    Es la diferencia entre las hojas A_T_S_IvsC y A_T_R_IvsC, probada formalmente.
+    S infectado  (+): T_S_I = Tetrasporofito (diploide) · Sensible · Infectado  (n = 3)
+        - Usand82   réplica 1  cepa Niebla        RQN 4.3            TIN 85.3
+        - Usand83   réplica 2  cepa Corral        RQN 3.4            TIN 90.9
+        - Usand84   réplica 3  cepa Corral        RQN 3.4            TIN 90.9
+    S control    (−): T_S_C = Tetrasporofito (diploide) · Sensible · Control  (n = 3)
+        - Usand60   réplica 1  cepa Niebla        RQN 7.4            TIN 87.7
+        - Usand61   réplica 2  cepa Corral        RQN 7.2            TIN 92.6
+        - Usand62   réplica 3  cepa Corral        RQN 6.6            TIN 89.4
+    R infectado  (−): T_R_I = Tetrasporofito (diploide) · Resistente · Infectado  (n = 3)
+        - Usand85   réplica 1  cepa Caleta Lenga  RQN 5.8            TIN 90.5
+        - Usand86   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.1
+        - Usand87   réplica 3  cepa Caleta Lenga  RQN 10             TIN 89.2
+    R control    (+): T_R_C = Tetrasporofito (diploide) · Resistente · Control  (n = 3)
+        - Usand69   réplica 1  cepa Caleta Lenga  RQN 7              TIN 89.8
+        - Usand70   réplica 2  cepa Caleta Lenga  RQN 6.6            TIN 90.7
+        - Usand71   réplica 3  cepa Caleta Lenga  RQN 6.8            TIN 89.4
+    Muestras usadas: 12 (los 4 grupos de la fase)
+    Resultado: 0 genes con padj < 0,05  (de ellos, |log2FC_ashr| > 1: 0 arriba, 0 abajo)
+
+[16] Hoja LRT_any_treatment_effect
+    Pregunta: ¿qué genes responden a la infección en AL MENOS UN grupo (cualquier fase o fenotipo)?
+    Modelo completo: ~ phase * phenotype * treatment   vs   reducido: ~ phase * phenotype
+    (se eliminan el tratamiento y todas sus interacciones)
+    Muestras usadas: las 35.
+    Resultado: 3424 de 7567 genes con padj < 0,05.
+    Ojo: en una LRT el padj es lo interpretable. La columna log2FoldChange corresponde solo al último
+    coeficiente del modelo completo (un término de interacción) y NO resume el efecto de la infección.
+    Para el tamaño/dirección del efecto, mirar las hojas A_*.
+
+[17] Hoja LRT_3way_interaction
+    Pregunta: ¿hay genes cuya respuesta a la infección depende a la vez de la fase Y del fenotipo?
+    (análogo al término F de 3 vías del ANOVA del manuscrito)
+    Modelo completo: ~ phase * phenotype * treatment   vs   reducido: ~ (phase + phenotype + treatment)^2
+    Muestras usadas: las 35.
+    Resultado: 4 de 7567 genes con padj < 0,05.
+    Misma advertencia sobre la columna log2FoldChange que en la hoja anterior.
+
+[18] Hoja DEG_summary
+    Una fila por contraste (A, B, C):
+      any_fdr05 = genes con padj < 0,05 (sin umbral de magnitud)
+      up        = padj < 0,05 y log2FoldChange_ashr >  1 (más del doble en el lado +)
+      down      = padj < 0,05 y log2FoldChange_ashr < −1 (menos de la mitad en el lado +)
+    Por eso up + down suele ser bastante menor que any_fdr05.
+
+4. RESUMEN RÁPIDO
+----------------------------------------------------------------------------------------------------
+    Hoja                        Lado +      Lado −                n muestras   padj<0,05
+    A_F_R_IvsC                  F_R_I       F_R_C                 6                 1777
+    A_F_S_IvsC                  F_S_I       F_S_C                 6                 1254
+    A_M_R_IvsC                  M_R_I       M_R_C                 6                  567
+    A_M_S_IvsC                  M_S_I       M_S_C                 5                  243
+    A_T_R_IvsC                  T_R_I       T_R_C                 6                  830
+    A_T_S_IvsC                  T_S_I       T_S_C                 6                 1653
+    B_F_C_SvsR                  F_S_C       F_R_C                 6                  337
+    B_F_I_SvsR                  F_S_I       F_R_I                 6                   20
+    B_M_C_SvsR                  M_S_C       M_R_C                 5                  633
+    B_M_I_SvsR                  M_S_I       M_R_I                 6                  125
+    B_T_C_SvsR                  T_S_C       T_R_C                 6                   34
+    B_T_I_SvsR                  T_S_I       T_R_I                 6                  131
+    C_F_interaction             F_S_I+F_R_C F_S_C+F_R_I           12                   1
+    C_M_interaction             M_S_I+M_R_C M_S_C+M_R_I           11                  22
+    C_T_interaction             T_S_I+T_R_C T_S_C+T_R_I           12                   0
+    LRT_any_treatment_effect    (global)                          35                3424
+    LRT_3way_interaction        (global)                          35                   4
+
+Otros archivos de la carpeta:
+  colData.tsv                      metadatos de las 35 muestras tal como entraron a DESeq2 (incluye RQN y TIN)
+  counts_raw_filtered.tsv          conteos estimados (tximport) de los genes probados
+  counts_normalized.tsv            conteos normalizados por DESeq2
+  normalization_factors_tximport.tsv  factores de normalización gen × muestra (tximport, longitud + profundidad)
+  vst_blind.tsv                    expresión transformada (VST, blind) usada en el PCA
+  PCA_vst_top1000.tsv              coordenadas PCA (1.000 genes más variables)
+  all_contrasts_log2FC_padj_wide.tsv  log2FoldChange (sin contraer) y padj de los 15 contrastes en una sola tabla ancha
+  TIN_sensitivity/                 familia A reajustada con TIN como covariable

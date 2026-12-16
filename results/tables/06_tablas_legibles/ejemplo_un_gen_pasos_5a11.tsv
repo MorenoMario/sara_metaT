@@ -1,0 +1,12 @@
+Paso	Valor	Qué significa
+5. Media normalizada Infectado	74.1	Promedio de la columna 4 en las 3 infectadas
+5. Media normalizada Control	1074.1	Promedio de la columna 4 en los 3 controles
+6. Cociente simple Infectado / Control	0.069	Cuántas veces más (o menos) expresado en infectadas, a mano
+6. log2 del cociente simple	-3.857	El mismo cambio en escala log2
+7. DESeq2 log2FoldChange (ajuste del modelo, MLE)	-3.858	DESeq2 estima el cambio con un modelo binomial negativo; queda muy cerca del cálculo a mano
+7. Error estándar (lfcSE)	0.272	Incertidumbre del log2FC (usa la dispersión del gen estimada con las 35 muestras)
+8. Estadístico de Wald = log2FC / lfcSE	-14.21	Cuántos errores estándar se aleja el cambio de cero
+9. p sin corregir	8.19e-46	Probabilidad de ver un cambio así si en realidad no hubiera diferencia
+10. FDR (Benjamini-Hochberg sobre 7.567 genes)	6.07e-42	p corregido por estar probando miles de genes a la vez: este valor es el que decide si es significativo (< 0,05)
+11. log2 contraído (ashr)	-3.695	Cambio 'encogido' hacia 0 cuando es incierto; es el que se reporta
+11. Veces de cambio = 2^|log2 contraído|	12.95	Negativo => el gen está esas veces MÁS BAJO en infectadas

@@ -10,7 +10,7 @@
 
 #### 2.6.1 RNA sequencing
 
-Total RNA was extracted from 35 thalli, comprising three biological replicates per combination of life-cycle phase (female gametophyte, male gametophyte, tetrasporophyte), phenotype (sensitive, resistant) and treatment (control, inoculated with *A. humile*), except for sensitive male controls (n = 2). RNA integrity was assessed on a Fragment Analyzer (RNA Quality Number, RQN). Loading failed for two samples (72 and 73), which therefore lack an RQN value. Libraries were prepared with **[kit; poly(A) selection / rRNA depletion]** and sequenced at the Integrated Microbiome Resource (IMR, Dalhousie University) on an Illumina NextSeq 2000 (2 × 151 bp, single flow cell). Sequencing yielded 660,330,220 read pairs in total (**[mean ± SD]** per library).
+Total RNA was extracted from 35 thalli, comprising three biological replicates per combination of life-cycle phase (female gametophyte, male gametophyte, tetrasporophyte), phenotype (sensitive, resistant) and treatment (control, inoculated with *A. humile*), except for sensitive male controls (n = 2). RNA integrity was assessed on a Fragment Analyzer (RNA Quality Number, RQN). The third sensitive male control (sample 63) was not sequenced because its RNA was degraded (RQN 1.4; 25S/18S ratio 0). Loading failed for two samples (72 and 73), which therefore lack an RQN value. Libraries were prepared with **[kit; poly(A) selection / rRNA depletion]** and sequenced at the Integrated Microbiome Resource (IMR, Dalhousie University) on an Illumina NextSeq 2000 (2 × 151 bp, single flow cell). Sequencing yielded 660,330,220 read pairs in total (**[mean ± SD]** per library).
 
 #### 2.6.2 Read processing
 
@@ -40,11 +40,28 @@ For each contrast, genes were considered differentially expressed at a Benjamini
 
 #### 2.6.6 Functional annotation and gene-set analysis
 
-Predicted proteins of *G. chilensis* and translated open reading frames of *A. humile* (seqkit v2.14.0) were annotated with three tools:
+Two protein sets were annotated: the 8,042 predicted proteins of the *G. chilensis* gene models, and the 44,623 TransDecoder open reading frames of the *A. humile* transcriptome, translated with seqkit v2.14.0. Three tools were used:
 
-- eggNOG-mapper v2.1.15 against eggNOG v5.0.2, using DIAMOND in more-sensitive mode with the taxonomic scope restricted to Eukaryota (Cantalapiedra et al., 2021).
-- InterProScan v5.78-109.0, Pfam member database (Jones et al., 2014).
-- run_dbcan v5.2.9 for carbohydrate-active enzymes (Zheng et al., 2023).
+- **eggNOG-mapper v2.1.15** (Cantalapiedra et al., 2021) against the **eggNOG v5.0.2** database (Huerta-Cepas et al., 2019).
+  - Search: DIAMOND v2.0.15 in more-sensitive mode (Buchfink et al., 2021), with the taxonomic scope restricted to Eukaryota.
+  - Output: functional descriptions, COG categories, EC numbers, Gene Ontology (GO) terms, and KEGG orthologues and pathways.
+- **InterProScan v5.78-109.0** (Jones et al., 2014), run with the **Pfam v38.2** member database only (Mistry et al., 2021).
+- **run_dbcan v5.2.9** (Zheng et al., 2023) for carbohydrate-active enzymes.
+  - It combined three methods: HMMER searches against the dbCAN HMM and dbCAN-sub databases, and a DIAMOND search against CAZy (Drula et al., 2022). All three databases were those distributed with dbCAN 5.2.9.
+  - A CAZyme family was assigned only when at least two of the three methods agreed.
+
+GO term names were retrieved from GO.db v3.22.0 (Gene Ontology release of 2025-07-22). KEGG pathway names were retrieved from the KEGG REST API with KEGGREST v1.50.0 (accessed 2026-12-14). Pathway membership itself came from the KEGG data bundled with eggNOG v5.0.2.
+
+Annotation coverage was as follows:
+
+| Annotation | *G. chilensis* (of 8,042) | *A. humile* (of 44,623) |
+|---|---|---|
+| eggNOG orthologue | 4,749 | 18,947 |
+| Pfam domain | 5,348 | 19,511 |
+| GO term | 3,148 | 12,468 |
+| KEGG orthologue | 3,665 | 14,395 |
+| KEGG pathway | 2,611 | 10,556 |
+| CAZyme (≥ 2 methods) | 171 | 328 |
 
 Gene sets relevant to the oxidative response were curated from Pfam domains, covering:
 
@@ -91,4 +108,4 @@ These are not part of Methods, but reviewers will look for them:
 
 #### References to add
 
-Aitchison 1986; Anderson 2001 (*Austral Ecol* 26:32); Benjamini & Hochberg 1995 (*JRSS B* 57:289); Cantalapiedra et al. 2021 (*Mol Biol Evol* 38:5825); Chen et al. 2018 (*Bioinformatics* 34:i884); Deng et al. 2022 (*Nucleic Acids Res* 50:e60); Ewels et al. 2016 (*Bioinformatics* 32:3047); Holm 1979 (*Scand J Stat* 6:65); Jones et al. 2014 (*Bioinformatics* 30:1236); Korotkevich et al. 2021 (*bioRxiv* 060012); Langmead & Salzberg 2012 (*Nat Methods* 9:357); Lin & Peddada 2024 (*Nat Methods* 21:83); Love et al. 2014 (*Genome Biol* 15:550); Lu et al. 2017 (*PeerJ Comput Sci* 3:e104); Patro et al. 2017 (*Nat Methods* 14:417); Quast et al. 2013 (*Nucleic Acids Res* 41:D590); Soneson et al. 2015 (*F1000Research* 4:1521); Srivastava et al. 2020 (*Genome Biol* 21:239); Stephens 2017 (*Biostatistics* 18:275); Wang et al. 2016 (*BMC Bioinformatics* 17:58); Wood et al. 2019 (*Genome Biol* 20:257); Zheng et al. 2023 (*Nucleic Acids Res* 51:W115). **Verify all citation details before submission.**
+Aitchison 1986; Anderson 2001 (*Austral Ecol* 26:32); Benjamini & Hochberg 1995 (*JRSS B* 57:289); Buchfink et al. 2021 (*Nat Methods* 18:366); Cantalapiedra et al. 2021 (*Mol Biol Evol* 38:5825); Chen et al. 2018 (*Bioinformatics* 34:i884); Deng et al. 2022 (*Nucleic Acids Res* 50:e60); Drula et al. 2022 (*Nucleic Acids Res* 50:D571); Ewels et al. 2016 (*Bioinformatics* 32:3047); Holm 1979 (*Scand J Stat* 6:65); Huerta-Cepas et al. 2019 (*Nucleic Acids Res* 47:D309); Jones et al. 2014 (*Bioinformatics* 30:1236); Korotkevich et al. 2021 (*bioRxiv* 060012); Langmead & Salzberg 2012 (*Nat Methods* 9:357); Lin & Peddada 2024 (*Nat Methods* 21:83); Love et al. 2014 (*Genome Biol* 15:550); Lu et al. 2017 (*PeerJ Comput Sci* 3:e104); Mistry et al. 2021 (*Nucleic Acids Res* 49:D412); Patro et al. 2017 (*Nat Methods* 14:417); Quast et al. 2013 (*Nucleic Acids Res* 41:D590); Soneson et al. 2015 (*F1000Research* 4:1521); Srivastava et al. 2020 (*Genome Biol* 21:239); Stephens 2017 (*Biostatistics* 18:275); Wang et al. 2016 (*BMC Bioinformatics* 17:58); Wood et al. 2019 (*Genome Biol* 20:257); Zheng et al. 2023 (*Nucleic Acids Res* 51:W115). **Verify all citation details before submission.**

@@ -1,0 +1,7 @@
+Muestra	Grupo	Transcritos (Salmon)	1. Salmon NumReads	1. Salmon TPM	1. Salmon EffectiveLength	2. tximport: conteo del gen (redondeado)	3. Factor de normalización	4. Conteo normalizado (= 2 / 3)
+Usand79	Hembra Resistente Infectado	Gchi|Gchil1542.t1	101	35.56	1648.8	101	1.217	83
+Usand80	Hembra Resistente Infectado	Gchi|Gchil1542.t1	69	35.86	1729.3	69	0.892	77.4
+Usand81	Hembra Resistente Infectado	Gchi|Gchil1542.t1	71	27.23	1660.6	71	1.145	62
+Usand66	Hembra Resistente Control	Gchi|Gchil1542.t1	792	384.4	1677.4	792	0.748	1059.2
+Usand67	Hembra Resistente Control	Gchi|Gchil1542.t1	1663	435.4	1512.1	1663	1.447	1149.5
+Usand68	Hembra Resistente Control	Gchi|Gchil1542.t1	724	390.93	1551.7	724	0.714	1013.5
